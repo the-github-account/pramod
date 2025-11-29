@@ -117,3 +117,4 @@ Starting detection...
 [h264 @ 0x74ae549d4580] error while decoding MB 79 52, bytestream -16
 [h264 @ 0x74ae54d0ae80] error while decoding MB 3 41, bytestream -8
 [h264 @ 0x74ae540cfb40] error while decoding MB 55 38, bytestream -6
+[h264 @ 0x74ae549d4580] error while decoding MB 74 49, bytestream -6
