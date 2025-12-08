@@ -1,1 +1,2898 @@
-[h264 @ 0x7048dc838b00] error while decoding MB 38 42, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 114 37, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 23 45, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 76 43, bytestream -20
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 77 43, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 61 44, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 17 39, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 23 44, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 72 60, bytestream -18
+[h264 @ 0x79fe5c052880] error while decoding MB 3 50, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 54 42, bytestream -34
+[h264 @ 0x79fe5cdda380] error while decoding MB 48 36, bytestream -16
+[h264 @ 0x79fe5c9d6040] error while decoding MB 16 51, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 115 37, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 25 31, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 16 39, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 29 46, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 37 41, bytestream -28
+[h264 @ 0x79fe5c9d6040] error while decoding MB 34 43, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 38 52, bytestream -20
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 36 46, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 57 54, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 106 18, bytestream -10
+[h264 @ 0x79fe5caa3a80] error while decoding MB 33 33, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 30 43, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 84 45, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 107 45, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 98 35, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 96 57, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 75 14, bytestream -20
+[h264 @ 0x79fe5c0afb00] error while decoding MB 3 52, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 38 40, bytestream -28
+[h264 @ 0x79fe5c084300] error while decoding MB 55 53, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 4 53, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 21 49, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 55 42, bytestream -22
+[h264 @ 0x79fe5c0c2680] error while decoding MB 23 48, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 53 41, bytestream -26
+[h264 @ 0x79fe5cb714c0] error while decoding MB 4 56, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 12 52, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 16 43, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 105 48, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 1 54, bytestream -16
+[h264 @ 0x79fe5c084300] error while decoding MB 103 40, bytestream -7
+[h264 @ 0x79fe5c052880] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c052880] error while decoding MB 0 48, bytestream 11176
+[h264 @ 0x79fe5cdda380] error while decoding MB 74 41, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 91 62, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 46 45, bytestream -19
+[h264 @ 0x79fe5c071880] error while decoding MB 18 53, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 25 53, bytestream -20
+[h264 @ 0x79fe5c0c2680] error while decoding MB 40 41, bytestream -20
+[h264 @ 0x79fe5c071880] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c071880] error while decoding MB 0 48, bytestream 22652
+[h264 @ 0x79fe5c052880] error while decoding MB 42 21, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 55 48, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 23 43, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 7 39, bytestream -6
+/home/pramod/Desktop/Work/Tapo/main.py:27: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  cutoff = datetime.utcnow() - timedelta(days=days)
+[h264 @ 0x79fe5c9d6040] error while decoding MB 55 46, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 51 46, bytestream -24
+[h264 @ 0x79fe5c0afb00] error while decoding MB 89 3, bytestream -12
+Starting detection...
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_14-10-22.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-10-22_1.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_14-10-22.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-10-22.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-23.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-23_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-24_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-25_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-55.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-23.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-55_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-56_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-57_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_14-12-55.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_14-12-55.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_08-45-14.mp4
+[DELETE] Old: 2025-11-27_08-45-16_3.jpg
+[DELETE] Old: 2025-11-27_08-45-15_2.jpg
+[DELETE] Old: 2025-11-27_08-45-14_1.jpg
+[DELETE] Old: 2025-11-27_07-41-08.mp4
+[DELETE] Old: 2025-11-27_07-41-09_3.jpg
+[DELETE] Old: 2025-11-27_07-41-09_2.jpg
+[DELETE] Old: 2025-11-27_07-41-08_1.jpg
+[DELETE] Old: 2025-11-27_07-36-39.mp4
+[DELETE] Old: 2025-11-27_07-36-41_3.jpg
+[DELETE] Old: 2025-11-27_07-36-39_2.jpg
+[DELETE] Old: 2025-11-27_07-36-39_1.jpg
+[DELETE] Old: 2025-11-27_07-35-05.mp4
+[DELETE] Old: 2025-11-27_07-35-06_2.jpg
+[DELETE] Old: 2025-11-27_07-35-07_3.jpg
+[DELETE] Old: 2025-11-27_07-35-05_1.jpg
+[DELETE] Old: 2025-11-27_07-06-37.mp4
+[DELETE] Old: 2025-11-27_07-06-37_1.jpg
+[DELETE] Old: 2025-11-27_06-58-00.mp4
+[DELETE] Old: 2025-11-27_06-58-02_3.jpg
+[DELETE] Old: 2025-11-27_06-58-01_2.jpg
+[DELETE] Old: 2025-11-27_06-58-00_1.jpg
+[DELETE] Old: 2025-11-27_06-54-26.mp4
+[DELETE] Old: 2025-11-27_06-54-30_3.jpg
+[DELETE] Old: 2025-11-27_06-54-29_2.jpg
+[DELETE] Old: 2025-11-27_06-54-26_1.jpg
+[DELETE] Old: 2025-11-27_06-43-55.mp4
+[DELETE] Old: 2025-11-27_06-43-58_3.jpg
+[DELETE] Old: 2025-11-27_06-43-57_2.jpg
+[DELETE] Old: 2025-11-27_06-43-55_1.jpg
+[DELETE] Old: 2025-11-27_06-42-09.mp4
+[DELETE] Old: 2025-11-27_06-42-11_3.jpg
+[DELETE] Old: 2025-11-27_06-42-10_2.jpg
+[DELETE] Old: 2025-11-27_06-42-09_1.jpg
+[DELETE] Old: 2025-11-27_06-41-00.mp4
+[DELETE] Old: 2025-11-27_06-41-00_1.jpg
+[DELETE] Old: 2025-11-27_06-40-37.mp4
+[DELETE] Old: 2025-11-27_06-40-38_3.jpg
+[DELETE] Old: 2025-11-27_06-40-37_2.jpg
+[DELETE] Old: 2025-11-27_06-40-37_1.jpg
+[DELETE] Old: 2025-11-27_06-40-02.mp4
+[DELETE] Old: 2025-11-27_06-40-02_1.jpg
+[DELETE] Old: 2025-11-27_06-38-52.mp4
+[DELETE] Old: 2025-11-27_06-38-52_2.jpg
+[DELETE] Old: 2025-11-27_06-38-52_1.jpg
+[DELETE] Old: 2025-11-27_06-38-10.mp4
+[DELETE] Old: 2025-11-27_06-38-16_3.jpg
+[DELETE] Old: 2025-11-27_06-38-11_2.jpg
+[DELETE] Old: 2025-11-27_06-38-10_1.jpg
+[DELETE] Old: 2025-11-27_06-38-03.mp4
+[DELETE] Old: 2025-11-27_06-38-03_2.jpg
+[DELETE] Old: 2025-11-27_06-38-03_1.jpg
+[DELETE] Old: 2025-11-27_06-37-34.mp4
+[DELETE] Old: 2025-11-27_06-37-35_2.jpg
+[DELETE] Old: 2025-11-27_06-37-34_1.jpg
+[DELETE] Old: 2025-11-27_06-37-27.mp4
+[DELETE] Old: 2025-11-27_06-37-27_1.jpg
+[DELETE] Old: 2025-11-27_06-37-06.mp4
+[DELETE] Old: 2025-11-27_06-37-09_2.jpg
+[DELETE] Old: 2025-11-27_06-37-06_1.jpg
+[DELETE] Old: 2025-11-27_06-34-17.mp4
+[DELETE] Old: 2025-11-27_06-34-17_1.jpg
+[DELETE] Old: 2025-11-27_06-30-33.mp4
+[DELETE] Old: 2025-11-27_06-30-36_3.jpg
+[DELETE] Old: 2025-11-27_06-30-34_2.jpg
+[DELETE] Old: 2025-11-27_06-30-33_1.jpg
+[DELETE] Old: 2025-11-27_06-30-20.mp4
+[DELETE] Old: 2025-11-27_06-30-23_2.jpg
+[DELETE] Old: 2025-11-27_06-30-20_1.jpg
+[DELETE] Old: 2025-11-27_06-30-02.mp4
+[DELETE] Old: 2025-11-27_06-30-04_3.jpg
+[DELETE] Old: 2025-11-27_06-30-03_2.jpg
+[DELETE] Old: 2025-11-27_06-30-02_1.jpg
+[DELETE] Old: 2025-11-27_06-29-52.mp4
+[DELETE] Old: 2025-11-27_06-29-54_3.jpg
+[DELETE] Old: 2025-11-27_06-29-53_2.jpg
+[DELETE] Old: 2025-11-27_06-29-52_1.jpg
+[DELETE] Old: 2025-11-27_06-27-13.mp4
+[DELETE] Old: 2025-11-27_06-27-14_3.jpg
+[DELETE] Old: 2025-11-27_06-27-13_2.jpg
+[DELETE] Old: 2025-11-27_06-27-13_1.jpg
+[DELETE] Old: 2025-11-27_06-26-43.mp4
+[DELETE] Old: 2025-11-27_06-26-45_3.jpg
+[DELETE] Old: 2025-11-27_06-26-44_2.jpg
+[DELETE] Old: 2025-11-27_06-26-43_1.jpg
+[DELETE] Old: 2025-11-27_06-25-14.mp4
+[DELETE] Old: 2025-11-27_06-25-15_3.jpg
+[DELETE] Old: 2025-11-27_06-25-15_2.jpg
+[DELETE] Old: 2025-11-27_06-25-14_1.jpg
+[DELETE] Old: 2025-11-27_06-23-41.mp4
+[DELETE] Old: 2025-11-27_06-23-42_3.jpg
+[DELETE] Old: 2025-11-27_06-23-42_2.jpg
+[DELETE] Old: 2025-11-27_06-23-41_1.jpg
+[DELETE] Old: 2025-11-27_06-23-10.mp4
+[DELETE] Old: 2025-11-27_06-23-12_3.jpg
+[DELETE] Old: 2025-11-27_06-23-11_2.jpg
+[DELETE] Old: 2025-11-27_06-23-10_1.jpg
+[DELETE] Old: 2025-11-27_06-22-42.mp4
+[DELETE] Old: 2025-11-27_06-22-44_3.jpg
+[DELETE] Old: 2025-11-27_06-22-44_2.jpg
+[DELETE] Old: 2025-11-27_06-22-42_1.jpg
+[DELETE] Old: 2025-11-27_06-22-34.mp4
+[DELETE] Old: 2025-11-27_06-22-35_2.jpg
+[DELETE] Old: 2025-11-27_06-22-34_1.jpg
+[DELETE] Old: 2025-11-27_06-19-42.mp4
+[DELETE] Old: 2025-11-27_06-19-44_3.jpg
+[DELETE] Old: 2025-11-27_06-19-43_2.jpg
+[DELETE] Old: 2025-11-27_06-19-42_1.jpg
+[DELETE] Old: 2025-11-27_06-19-14.mp4
+[DELETE] Old: 2025-11-27_06-19-16_3.jpg
+[DELETE] Old: 2025-11-27_06-19-15_2.jpg
+[DELETE] Old: 2025-11-27_06-19-14_1.jpg
+[DELETE] Old: 2025-11-27_06-18-51.mp4
+[DELETE] Old: 2025-11-27_06-18-52_3.jpg
+[DELETE] Old: 2025-11-27_06-18-51_2.jpg
+[DELETE] Old: 2025-11-27_06-18-51_1.jpg
+[DELETE] Old: 2025-11-27_06-12-30.mp4
+[DELETE] Old: 2025-11-27_06-12-33_3.jpg
+[DELETE] Old: 2025-11-27_06-12-31_2.jpg
+[DELETE] Old: 2025-11-27_06-12-30_1.jpg
+[DELETE] Old: 2025-11-27_06-08-57.mp4
+[DELETE] Old: 2025-11-27_06-08-58_2.jpg
+[DELETE] Old: 2025-11-27_06-08-57_1.jpg
+[DELETE] Old: 2025-11-27_06-01-41.mp4
+[DELETE] Old: 2025-11-27_06-01-43_3.jpg
+[DELETE] Old: 2025-11-27_06-01-42_2.jpg
+[DELETE] Old: 2025-11-27_06-01-41_1.jpg
+[DELETE] Old: 2025-11-27_05-48-18.mp4
+[DELETE] Old: 2025-11-27_05-48-18_2.jpg
+[DELETE] Old: 2025-11-27_05-48-18_1.jpg
+[DELETE] Old: 2025-11-27_05-45-04.mp4
+[DELETE] Old: 2025-11-27_05-45-05_3.jpg
+[DELETE] Old: 2025-11-27_05-45-05_2.jpg
+[DELETE] Old: 2025-11-27_05-45-04_1.jpg
+[DELETE] Old: 2025-11-27_05-36-07.mp4
+[DELETE] Old: 2025-11-27_05-36-07_2.jpg
+[DELETE] Old: 2025-11-27_05-36-07_1.jpg
+[DELETE] Old: 2025-11-27_05-35-53.mp4
+[DELETE] Old: 2025-11-27_05-35-54_3.jpg
+[DELETE] Old: 2025-11-27_05-35-54_2.jpg
+[DELETE] Old: 2025-11-27_05-35-53_1.jpg
+[DELETE] Old: 2025-11-27_05-35-27.mp4
+[DELETE] Old: 2025-11-27_05-35-29_3.jpg
+[DELETE] Old: 2025-11-27_05-35-28_2.jpg
+[DELETE] Old: 2025-11-27_05-35-27_1.jpg
+[DELETE] Old: 2025-11-27_05-22-07.mp4
+[DELETE] Old: 2025-11-27_05-22-08_3.jpg
+[DELETE] Old: 2025-11-27_05-22-08_2.jpg
+[DELETE] Old: 2025-11-27_05-22-07_1.jpg
+[DELETE] Old: 2025-11-27_05-21-30.mp4
+[DELETE] Old: 2025-11-27_05-21-32_3.jpg
+[DELETE] Old: 2025-11-27_05-21-31_2.jpg
+[DELETE] Old: 2025-11-27_05-21-30_1.jpg
+[DELETE] Old: 2025-11-27_05-21-21.mp4
+[DELETE] Old: 2025-11-27_05-21-22_2.jpg
+[DELETE] Old: 2025-11-27_05-21-22_1.jpg
+[DELETE] Old: 2025-11-27_05-20-44.mp4
+[DELETE] Old: 2025-11-27_05-20-46_3.jpg
+[DELETE] Old: 2025-11-27_05-20-45_2.jpg
+[DELETE] Old: 2025-11-27_05-20-44_1.jpg
+[DELETE] Old: 2025-11-27_05-20-17.mp4
+[DELETE] Old: 2025-11-27_05-20-20_3.jpg
+[DELETE] Old: 2025-11-27_05-20-18_2.jpg
+[DELETE] Old: 2025-11-27_05-20-17_1.jpg
+[DELETE] Old: 2025-11-27_05-19-21.mp4
+[DELETE] Old: 2025-11-27_05-19-22_3.jpg
+[DELETE] Old: 2025-11-27_05-19-22_2.jpg
+[DELETE] Old: 2025-11-27_05-19-21_1.jpg
+[DELETE] Old: 2025-11-27_05-19-04.mp4
+[DELETE] Old: 2025-11-27_05-19-05_3.jpg
+[DELETE] Old: 2025-11-27_05-19-05_2.jpg
+[DELETE] Old: 2025-11-27_05-19-04_1.jpg
+[DELETE] Old: 2025-11-27_05-18-48.mp4
+[DELETE] Old: 2025-11-27_05-18-50_3.jpg
+[DELETE] Old: 2025-11-27_05-18-49_2.jpg
+[DELETE] Old: 2025-11-27_05-18-48_1.jpg
+[DELETE] Old: 2025-11-27_05-17-36.mp4
+[DELETE] Old: 2025-11-27_05-17-38_3.jpg
+[DELETE] Old: 2025-11-27_05-17-37_2.jpg
+[DELETE] Old: 2025-11-27_05-17-36_1.jpg
+[DELETE] Old: 2025-11-27_05-16-46.mp4
+[DELETE] Old: 2025-11-27_05-16-48_3.jpg
+[DELETE] Old: 2025-11-27_05-16-46_2.jpg
+[DELETE] Old: 2025-11-27_05-16-46_1.jpg
+[DELETE] Old: 2025-11-27_05-16-29.mp4
+[DELETE] Old: 2025-11-27_05-16-30_3.jpg
+[DELETE] Old: 2025-11-27_05-16-30_2.jpg
+[DELETE] Old: 2025-11-27_05-16-29_1.jpg
+[DELETE] Old: 2025-11-27_05-16-14.mp4
+[DELETE] Old: 2025-11-27_05-16-15_3.jpg
+[DELETE] Old: 2025-11-27_05-16-15_2.jpg
+[DELETE] Old: 2025-11-27_05-16-14_1.jpg
+[DELETE] Old: 2025-11-27_05-16-01.mp4
+[DELETE] Old: 2025-11-27_05-16-01_1.jpg
+[DELETE] Old: 2025-11-27_05-15-11.mp4
+[DELETE] Old: 2025-11-27_05-15-11_2.jpg
+[DELETE] Old: 2025-11-27_05-15-11_1.jpg
+[DELETE] Old: 2025-11-27_05-15-01.mp4
+[DELETE] Old: 2025-11-27_05-15-01_1.jpg
+[DELETE] Old: 2025-11-27_05-14-02.mp4
+[DELETE] Old: 2025-11-27_05-14-02_2.jpg
+[DELETE] Old: 2025-11-27_05-14-02_1.jpg
+[DELETE] Old: 2025-11-27_05-10-41.mp4
+[DELETE] Old: 2025-11-27_05-10-43_3.jpg
+[DELETE] Old: 2025-11-27_05-10-42_2.jpg
+[DELETE] Old: 2025-11-27_05-10-41_1.jpg
+[DELETE] Old: 2025-11-27_05-09-32.mp4
+[DELETE] Old: 2025-11-27_05-09-32_1.jpg
+[DELETE] Old: 2025-11-27_05-09-27.mp4
+[DELETE] Old: 2025-11-27_05-09-27_1.jpg
+[DELETE] Old: 2025-11-27_05-07-30.mp4
+[DELETE] Old: 2025-11-27_05-07-32_3.jpg
+[DELETE] Old: 2025-11-27_05-07-32_2.jpg
+[DELETE] Old: 2025-11-27_05-07-30_1.jpg
+[DELETE] Old: 2025-11-27_05-05-15.mp4
+[DELETE] Old: 2025-11-27_05-05-15_1.jpg
+[DELETE] Old: 2025-11-27_05-02-37.mp4
+[DELETE] Old: 2025-11-27_05-02-43_3.jpg
+[DELETE] Old: 2025-11-27_05-02-43_2.jpg
+[DELETE] Old: 2025-11-27_05-02-38_1.jpg
+[DELETE] Old: 2025-11-27_05-02-04.mp4
+[DELETE] Old: 2025-11-27_05-02-05_3.jpg
+[DELETE] Old: 2025-11-27_05-02-05_2.jpg
+[DELETE] Old: 2025-11-27_05-02-04_1.jpg
+[DELETE] Old: 2025-11-27_05-00-57.mp4
+[DELETE] Old: 2025-11-27_05-00-57_1.jpg
+[DELETE] Old: 2025-11-27_05-00-42.mp4
+[DELETE] Old: 2025-11-27_05-00-45_3.jpg
+[DELETE] Old: 2025-11-27_05-00-43_2.jpg
+[DELETE] Old: 2025-11-27_05-00-42_1.jpg
+[DELETE] Old: 2025-11-27_04-53-35.mp4
+[DELETE] Old: 2025-11-27_04-53-38_3.jpg
+[DELETE] Old: 2025-11-27_04-53-37_2.jpg
+[DELETE] Old: 2025-11-27_04-53-35_1.jpg
+[DELETE] Old: 2025-11-27_04-43-27.mp4
+[DELETE] Old: 2025-11-27_04-43-28_2.jpg
+[DELETE] Old: 2025-11-27_04-43-27_1.jpg
+[DELETE] Old: 2025-11-27_04-43-20.mp4
+[DELETE] Old: 2025-11-27_04-43-21_2.jpg
+[DELETE] Old: 2025-11-27_04-43-20_1.jpg
+[DELETE] Old: 2025-11-27_04-41-28.mp4
+[DELETE] Old: 2025-11-27_04-41-28_1.jpg
+[DELETE] Old: 2025-11-27_04-38-55.mp4
+[DELETE] Old: 2025-11-27_04-38-56_2.jpg
+[DELETE] Old: 2025-11-27_04-38-55_1.jpg
+[DELETE] Old: 2025-11-27_04-37-41.mp4
+[DELETE] Old: 2025-11-27_04-37-43_2.jpg
+[DELETE] Old: 2025-11-27_04-37-41_1.jpg
+[DELETE] Old: 2025-11-27_04-37-03.mp4
+[DELETE] Old: 2025-11-27_04-37-05_3.jpg
+[DELETE] Old: 2025-11-27_04-37-04_2.jpg
+[DELETE] Old: 2025-11-27_04-37-03_1.jpg
+[DELETE] Old: 2025-11-27_04-36-42.mp4
+[DELETE] Old: 2025-11-27_04-36-43_3.jpg
+[DELETE] Old: 2025-11-27_04-36-42_2.jpg
+[DELETE] Old: 2025-11-27_04-36-42_1.jpg
+[DELETE] Old: 2025-11-27_04-33-18.mp4
+[DELETE] Old: 2025-11-27_04-33-19_3.jpg
+[DELETE] Old: 2025-11-27_04-33-18_2.jpg
+[DELETE] Old: 2025-11-27_04-33-18_1.jpg
+[DELETE] Old: 2025-11-27_03-03-02.mp4
+[DELETE] Old: 2025-11-27_03-03-02_2.jpg
+[DELETE] Old: 2025-11-27_03-03-02_1.jpg
+[DELETE] Old: 2025-11-27_03-02-28.mp4
+[DELETE] Old: 2025-11-27_03-02-30_3.jpg
+[DELETE] Old: 2025-11-27_03-02-29_2.jpg
+[DELETE] Old: 2025-11-27_03-02-28_1.jpg
+[DELETE] Old: 2025-11-27_03-00-08.mp4
+[DELETE] Old: 2025-11-27_03-00-13_3.jpg
+[DELETE] Old: 2025-11-27_03-00-11_2.jpg
+[DELETE] Old: 2025-11-27_03-00-08_1.jpg
+[DELETE] Old: 2025-11-27_02-49-57.mp4
+[DELETE] Old: 2025-11-27_02-50-01_3.jpg
+[DELETE] Old: 2025-11-27_02-49-58_2.jpg
+[DELETE] Old: 2025-11-27_02-49-57_1.jpg
+[DELETE] Old: 2025-11-27_02-44-49.mp4
+[DELETE] Old: 2025-11-27_02-44-49_1.jpg
+[DELETE] Old: 2025-11-27_01-59-38.mp4
+[DELETE] Old: 2025-11-27_01-59-38_1.jpg
+[DELETE] Old: 2025-11-27_01-59-30.mp4
+[DELETE] Old: 2025-11-27_01-59-31_3.jpg
+[DELETE] Old: 2025-11-27_01-59-30_2.jpg
+[DELETE] Old: 2025-11-27_01-59-30_1.jpg
+[DELETE] Old: 2025-11-27_01-45-46.mp4
+[DELETE] Old: 2025-11-27_01-45-48_3.jpg
+[DELETE] Old: 2025-11-27_01-45-47_2.jpg
+[DELETE] Old: 2025-11-27_01-45-46_1.jpg
+[DELETE] Old: 2025-11-27_01-44-32.mp4
+[DELETE] Old: 2025-11-27_01-44-34_3.jpg
+[DELETE] Old: 2025-11-27_01-44-34_2.jpg
+[DELETE] Old: 2025-11-27_01-44-32_1.jpg
+[DELETE] Old: 2025-11-27_01-10-47.mp4
+[DELETE] Old: 2025-11-27_01-10-50_3.jpg
+[DELETE] Old: 2025-11-27_01-10-49_2.jpg
+[DELETE] Old: 2025-11-27_01-10-47_1.jpg
+[DELETE] Old: 2025-11-27_01-10-37.mp4
+[DELETE] Old: 2025-11-27_01-10-39_3.jpg
+[DELETE] Old: 2025-11-27_01-10-39_2.jpg
+[DELETE] Old: 2025-11-27_01-10-37_1.jpg
+[DELETE] Old: 2025-11-27_01-08-50.mp4
+[DELETE] Old: 2025-11-27_01-08-52_3.jpg
+[DELETE] Old: 2025-11-27_01-08-51_2.jpg
+[DELETE] Old: 2025-11-27_01-08-50_1.jpg
+[DELETE] Old: 2025-11-27_01-08-45.mp4
+[DELETE] Old: 2025-11-27_01-08-45_1.jpg
+[DELETE] Old: 2025-11-27_01-08-33.mp4
+[DELETE] Old: 2025-11-27_01-08-33_1.jpg
+[DELETE] Old: 2025-11-26_14-27-08.mp4
+[DELETE] Old: 2025-11-26_14-27-08_1.jpg
+[DELETE] Old: 2025-11-26_14-26-46.mp4
+[DELETE] Old: 2025-11-26_14-26-47_2.jpg
+[DELETE] Old: 2025-11-26_14-26-46_1.jpg
+[DELETE] Old: 2025-11-26_14-05-14.mp4
+[DELETE] Old: 2025-11-26_14-05-16_3.jpg
+[DELETE] Old: 2025-11-26_14-05-15_2.jpg
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_15-14-36.mp4
+[DELETE] Old: 2025-11-26_14-05-14_1.jpg
+[DELETE] Old: 2025-11-26_13-32-07.mp4
+[DELETE] Old: 2025-11-26_13-32-11_3.jpg
+[DELETE] Old: 2025-11-26_13-32-08_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-14-36_1.jpg
+[DELETE] Old: 2025-11-26_13-32-07_1.jpg
+[DELETE] Old: 2025-11-26_13-06-24.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-14-37_2.jpg
+[DELETE] Old: 2025-11-26_13-06-26_3.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-14-38_3.jpg
+[DELETE] Old: 2025-11-26_13-06-26_2.jpg
+[DELETE] Old: 2025-11-26_13-06-24_1.jpg
+[DELETE] Old: 2025-11-26_12-53-50.mp4
+[DELETE] Old: 2025-11-26_12-53-51_3.jpg
+[DELETE] Old: 2025-11-26_12-53-51_2.jpg
+[DELETE] Old: 2025-11-26_12-53-50_1.jpg
+[DELETE] Old: 2025-11-26_12-35-44.mp4
+[DELETE] Old: 2025-11-26_12-35-47_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_15-14-36.mp4
+[DELETE] Old: 2025-11-26_12-35-44_2.jpg
+[DELETE] Old: 2025-11-26_12-35-44_1.jpg
+[DELETE] Old: 2025-11-26_12-35-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-14-36.mp4
+[DELETE] Old: 2025-11-26_12-35-36_3.jpg
+[DELETE] Old: 2025-11-26_12-35-34_2.jpg
+[DELETE] Old: 2025-11-26_12-35-33_1.jpg
+[DELETE] Old: 2025-11-26_12-22-06.mp4
+[DELETE] Old: 2025-11-26_12-22-09_3.jpg
+[DELETE] Old: 2025-11-26_12-22-08_2.jpg
+[DELETE] Old: 2025-11-26_12-22-06_1.jpg
+[DELETE] Old: 2025-11-26_12-00-40.mp4
+[DELETE] Old: 2025-11-26_12-00-41_2.jpg
+[DELETE] Old: 2025-11-26_12-00-40_1.jpg
+[DELETE] Old: 2025-11-26_11-41-25.mp4
+[DELETE] Old: 2025-11-26_11-41-27_3.jpg
+[DELETE] Old: 2025-11-26_11-41-26_2.jpg
+[DELETE] Old: 2025-11-26_11-41-25_1.jpg
+[DELETE] Old: 2025-11-26_11-41-10.mp4
+[DELETE] Old: 2025-11-26_11-41-12_3.jpg
+[DELETE] Old: 2025-11-26_11-41-11_2.jpg
+[DELETE] Old: 2025-11-26_11-41-10_1.jpg
+[DELETE] Old: 2025-11-26_11-29-14.mp4
+[DELETE] Old: 2025-11-26_11-29-14_1.jpg
+[DELETE] Old: 2025-11-26_09-56-29.mp4
+[DELETE] Old: 2025-11-26_09-56-31_3.jpg
+[DELETE] Old: 2025-11-26_09-56-30_2.jpg
+[DELETE] Old: 2025-11-26_09-56-29_1.jpg
+[DELETE] Old: 2025-11-26_09-55-05.mp4
+[DELETE] Old: 2025-11-26_09-55-06_3.jpg
+[DELETE] Old: 2025-11-26_09-55-06_2.jpg
+[DELETE] Old: 2025-11-26_09-55-05_1.jpg
+[DELETE] Old: 2025-11-26_09-41-15.mp4
+[DELETE] Old: 2025-11-26_09-41-16_3.jpg
+[DELETE] Old: 2025-11-26_09-41-16_2.jpg
+[DELETE] Old: 2025-11-26_09-41-15_1.jpg
+[DELETE] Old: 2025-11-26_09-41-09.mp4
+[DELETE] Old: 2025-11-26_09-41-09_1.jpg
+[DELETE] Old: 2025-11-26_09-14-12.mp4
+[DELETE] Old: 2025-11-26_09-14-15_3.jpg
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_15-15-21.mp4
+[DELETE] Old: 2025-11-26_09-14-13_2.jpg
+[DELETE] Old: 2025-11-26_09-14-12_1.jpg
+[DELETE] Old: 2025-11-26_09-02-43.mp4
+[DELETE] Old: 2025-11-26_09-02-44_3.jpg
+[h264 @ 0x79fe5c052880] error while decoding MB 113 41, bytestream -28
+[h264 @ 0x79fe5cdda380] error while decoding MB 56 50, bytestream -24
+[h264 @ 0x79fe5c2633c0] error while decoding MB 19 51, bytestream -16
+[h264 @ 0x79fe5caa3a80] error while decoding MB 33 59, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 35 44, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 41 38, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 27 44, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 108 47, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 52 47, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 44 44, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 36 43, bytestream -30
+[h264 @ 0x79fe5c2633c0] error while decoding MB 116 20, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 39 52, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 91 43, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 45 43, bytestream -26
+[h264 @ 0x79fe5cdda380] error while decoding MB 73 52, bytestream -18
+[h264 @ 0x79fe5cb714c0] error while decoding MB 16 52, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 65 63, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 54 56, bytestream -14
+[h264 @ 0x79fe5c9d6040] error while decoding MB 106 38, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 110 38, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 51 51, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 7 39, bytestream -30
+[h264 @ 0x79fe5c0c2680] error while decoding MB 2 60, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 3 44, bytestream -26
+[h264 @ 0x79fe5cd0c940] error while decoding MB 100 52, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 20 52, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 47 49, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 93 44, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 49 39, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 20 45, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 119 43, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 12 49, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 52 41, bytestream -18
+[h264 @ 0x79fe5c084300] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c084300] error while decoding MB 0 43, bytestream 22613
+[h264 @ 0x79fe5c2633c0] error while decoding MB 84 48, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 11 49, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 6 41, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 8 53, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 112 39, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 110 39, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 49 52, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 107 43, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 96 44, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 26 49, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 41 44, bytestream -16
+[h264 @ 0x79fe5caa3a80] error while decoding MB 76 44, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 72 52, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 25 44, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 113 58, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 54 46, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 2 45, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 71 60, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 37 40, bytestream -20
+[h264 @ 0x79fe5c0c2680] error while decoding MB 0 53, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 41 45, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 108 33, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 31 40, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 104 50, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 54 44, bytestream -20
+[h264 @ 0x79fe5c9d6040] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c9d6040] error while decoding MB 0 41, bytestream 10002
+[h264 @ 0x79fe5caa3a80] error while decoding MB 74 52, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 31 44, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 8 60, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 38 41, bytestream -13
+[h264 @ 0x79fe5c0afb00] error while decoding MB 89 27, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 81 53, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 49 60, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 89 53, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 1 45, bytestream -20
+[h264 @ 0x79fe5c0c2680] error while decoding MB 97 43, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 55 51, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 51 13, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 18 52, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 104 33, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 37 58, bytestream -22
+[h264 @ 0x79fe5c23db40] error while decoding MB 33 45, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 15 46, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 37 44, bytestream -28
+[h264 @ 0x79fe5c071880] error while decoding MB 23 53, bytestream -20
+[h264 @ 0x79fe5c0afb00] error while decoding MB 76 49, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 41 55, bytestream -24
+[h264 @ 0x79fe5cb714c0] error while decoding MB 69 43, bytestream -20
+[h264 @ 0x79fe5cdda380] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5cdda380] error while decoding MB 0 43, bytestream 32087
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 26 43, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 85 42, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 1 39, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 5 43, bytestream -28
+[h264 @ 0x79fe5caa3a80] error while decoding MB 32 38, bytestream -24
+[h264 @ 0x79fe5c23db40] error while decoding MB 95 38, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 98 38, bytestream -32
+[h264 @ 0x79fe5c052880] error while decoding MB 28 44, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 45 43, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 16 45, bytestream -16
+[h264 @ 0x79fe5c0afb00] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0afb00] error while decoding MB 0 41, bytestream 37651
+[h264 @ 0x79fe5caa3a80] left block unavailable for requested intra mode
+[h264 @ 0x79fe5caa3a80] error while decoding MB 0 45, bytestream 35092
+[h264 @ 0x79fe5c23db40] error while decoding MB 25 17, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 113 39, bytestream -28
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 30 53, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 51 46, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 17 48, bytestream -22
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 96 64, bytestream -22
+[h264 @ 0x79fe5cdda380] error while decoding MB 2 25, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 45 63, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 116 35, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 25 48, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 47 62, bytestream -27
+[h264 @ 0x79fe5caa3a80] error while decoding MB 1 46, bytestream -18
+[h264 @ 0x79fe5c250780] error while decoding MB 51 54, bytestream -16
+[h264 @ 0x79fe5c0c2680] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0c2680] error while decoding MB 0 41, bytestream 8905
+[h264 @ 0x79fe5c084300] error while decoding MB 100 47, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 64 40, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 86 54, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 3 55, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 21 23, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 30 47, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 58 42, bytestream -26
+[h264 @ 0x79fe5c2633c0] error while decoding MB 42 43, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 45 11, bytestream -20
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 99 51, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 107 51, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 106 45, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 36 53, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 92 10, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 6 62, bytestream -22
+[h264 @ 0x79fe5cdda380] error while decoding MB 39 54, bytestream -34
+[h264 @ 0x79fe5cb714c0] error while decoding MB 110 40, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 65 43, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 86 51, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 32 43, bytestream -28
+[h264 @ 0x79fe5c071880] error while decoding MB 103 30, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 49 45, bytestream -12
+[h264 @ 0x79fe5c052880] error while decoding MB 33 45, bytestream -5
+[h264 @ 0x79fe5cb714c0] error while decoding MB 71 61, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 15 46, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 41 49, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 77 56, bytestream -22
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 73 56, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 103 49, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 118 48, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 34 17, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 59 62, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 104 62, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 50 27, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 43 60, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 105 38, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 26 60, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 9 61, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 103 30, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 58 60, bytestream -18
+[h264 @ 0x79fe5caa3a80] error while decoding MB 61 60, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 5 62, bytestream -46
+[h264 @ 0x79fe5cd0c940] error while decoding MB 26 7, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 35 61, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 59 61, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 32 61, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 11 61, bytestream -36
+[h264 @ 0x79fe5c052880] error while decoding MB 67 61, bytestream -16
+[h264 @ 0x79fe5cd0c940] error while decoding MB 71 61, bytestream -24
+[h264 @ 0x79fe5cdda380] error while decoding MB 90 61, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 56 61, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 102 54, bytestream -20
+[h264 @ 0x79fe5caa3a80] error while decoding MB 50 61, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 59 61, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 65 61, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 77 61, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 50 31, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 6 62, bytestream -40
+[h264 @ 0x79fe5c0c2680] error while decoding MB 1 62, bytestream -32
+[h264 @ 0x79fe5c084300] error while decoding MB 100 61, bytestream -22
+[h264 @ 0x79fe5c052880] error while decoding MB 41 35, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 67 61, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 30 24, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 105 37, bytestream -22
+[h264 @ 0x79fe5c9d6040] error while decoding MB 89 18, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 19 37, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 104 53, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 31 43, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 102 22, bytestream -24
+[h264 @ 0x79fe5c071880] error while decoding MB 74 54, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 34 42, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 84 31, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 9 37, bytestream -19
+[h264 @ 0x79fe5c9d6040] error while decoding MB 58 32, bytestream -16
+[h264 @ 0x79fe5cdda380] error while decoding MB 45 36, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 27 36, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 49 45, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 55 56, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 102 36, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 80 37, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 54 32, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 39 56, bytestream -13
+[h264 @ 0x79fe5cdda380] error while decoding MB 85 53, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 27 37, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 92 53, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 43 43, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 71 36, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 52 42, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 14 36, bytestream -10
+[h264 @ 0x79fe5caa3a80] error while decoding MB 112 35, bytestream -18
+[h264 @ 0x79fe5c084300] error while decoding MB 99 42, bytestream -20
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 111 31, bytestream -22
+[h264 @ 0x79fe5c071880] error while decoding MB 40 38, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 25 36, bytestream -22
+[h264 @ 0x79fe5c9d6040] error while decoding MB 84 37, bytestream -14
+[h264 @ 0x79fe5c9d6040] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c9d6040] error while decoding MB 0 32, bytestream 2876
+[h264 @ 0x79fe5c250780] error while decoding MB 72 27, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 97 35, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 64 54, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 115 31, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 92 30, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 48 42, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 78 22, bytestream -16
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 10 62, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 82 35, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 98 53, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 98 30, bytestream -14
+[h264 @ 0x79fe5c9d6040] error while decoding MB 1 37, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 72 36, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 105 58, bytestream -16
+[h264 @ 0x79fe5c052880] error while decoding MB 44 37, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 19 32, bytestream -22
+[h264 @ 0x79fe5c052880] error while decoding MB 34 53, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 35 53, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 83 36, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 83 36, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 9 37, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 71 53, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 109 35, bytestream -18
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 103 42, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 81 36, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 5 37, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 108 36, bytestream -34
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 107 42, bytestream -22
+[h264 @ 0x79fe5c2633c0] error while decoding MB 5 37, bytestream -16
+[h264 @ 0x79fe5cb714c0] error while decoding MB 47 36, bytestream -14
+[h264 @ 0x79fe5c2633c0] cabac decode of qscale diff failed at 113 41
+[h264 @ 0x79fe5c2633c0] error while decoding MB 113 41, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 25 32, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 107 41, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 0 38, bytestream 20566
+[h264 @ 0x79fe5c0a1d40] cabac decode of qscale diff failed at 1 43
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 1 43, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 33 32, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 81 26, bytestream -26
+[h264 @ 0x79fe5c071880] error while decoding MB 34 32, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 57 53, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 80 23, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 111 31, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 94 35, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 113 41, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 59 37, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 72 35, bytestream -12
+[h264 @ 0x79fe5c052880] error while decoding MB 35 37, bytestream -20
+[h264 @ 0x79fe5cdda380] error while decoding MB 43 37, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 72 60, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 77 54, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 114 36, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 101 49, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 6 37, bytestream -26
+[h264 @ 0x79fe5caa3a80] error while decoding MB 98 36, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 7 36, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 51 54, bytestream -5
+[h264 @ 0x79fe5cd0c940] error while decoding MB 108 36, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 113 24, bytestream -12
+[h264 @ 0x79fe5c071880] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c071880] error while decoding MB 0 37, bytestream 34200
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 9 37, bytestream -24
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 43 43, bytestream -14
+[h264 @ 0x79fe5c9d6040] error while decoding MB 66 23, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 53 36, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 51 36, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 62 53, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 87 35, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 97 45, bytestream -4
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 51 36, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 15 32, bytestream -16
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 86 5, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 82 35, bytestream -18
+[h264 @ 0x79fe5cd0c940] error while decoding MB 85 42, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 38 27, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 108 36, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 35 42, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 20 36, bytestream -26
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 117 35, bytestream -24
+[h264 @ 0x79fe5cdda380] error while decoding MB 104 41, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 31 53, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 91 35, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 95 41, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 72 41, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 32 48, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 107 57, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 18 37, bytestream -16
+[h264 @ 0x79fe5c9d6040] error while decoding MB 24 37, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 46 42, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 109 35, bytestream -22
+[h264 @ 0x79fe5c0c2680] error while decoding MB 5 54, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 17 27, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 23 53, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 14 26, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 88 35, bytestream -18
+[h264 @ 0x79fe5c250780] error while decoding MB 28 45, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 115 36, bytestream -14
+[h264 @ 0x79fe5c084300] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c084300] error while decoding MB 0 42, bytestream 8211
+[h264 @ 0x79fe5c250780] error while decoding MB 47 48, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 101 24, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 101 31, bytestream -28
+[h264 @ 0x79fe5c23db40] error while decoding MB 39 36, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 40 26, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 100 31, bytestream -16
+[h264 @ 0x79fe5cd0c940] error while decoding MB 36 53, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 30 42, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 77 41, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 64 35, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 17 27, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 56 51, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 20 41, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 119 40, bytestream -22
+[h264 @ 0x79fe5c0c2680] error while decoding MB 64 36, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 32 42, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 113 35, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 74 41, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 80 4, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 87 41, bytestream -16
+[h264 @ 0x79fe5c0afb00] error while decoding MB 26 36, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 4 10, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 93 41, bytestream -18
+[h264 @ 0x79fe5cdda380] error while decoding MB 106 41, bytestream -14
+[h264 @ 0x79fe5cc3ef00] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 0 37, bytestream 23598
+[h264 @ 0x79fe5cd0c940] error while decoding MB 78 55, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 108 39, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 69 36, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 114 41, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 102 40, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 38 9, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 87 40, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 52 41, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 72 35, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 55 36, bytestream -18
+[h264 @ 0x79fe5cb714c0] error while decoding MB 28 36, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 28 41, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 73 41, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 58 13, bytestream -20
+[h264 @ 0x79fe5c0afb00] error while decoding MB 4 53, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 88 40, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 82 40, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 111 41, bytestream -16
+[h264 @ 0x79fe5c052880] error while decoding MB 0 36, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 110 35, bytestream -22
+[h264 @ 0x79fe5c0c2680] error while decoding MB 116 35, bytestream -22
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 4 53, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 50 36, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 8 42, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 84 30, bytestream -20
+[h264 @ 0x79fe5cd0c940] error while decoding MB 105 52, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 67 36, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 80 35, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 51 53, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 101 35, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 19 35, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 53 26, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 51 31, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 69 51, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 88 26, bytestream -20
+[h264 @ 0x79fe5c250780] error while decoding MB 40 42, bytestream -16
+[h264 @ 0x79fe5c2633c0] error while decoding MB 11 31, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 37 37, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 100 41, bytestream -16
+[h264 @ 0x79fe5caa3a80] error while decoding MB 6 22, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 41 36, bytestream -22
+[h264 @ 0x79fe5c0c2680] error while decoding MB 74 36, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 39 24, bytestream -26
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 112 50, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 66 36, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 74 24, bytestream -16
+[h264 @ 0x79fe5c071880] error while decoding MB 8 63, bytestream -20
+[h264 @ 0x79fe5c23db40] error while decoding MB 26 35, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 26 52, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 87 35, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 78 40, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 87 40, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 36 35, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 79 29, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 39 36, bytestream -14
+[h264 @ 0x79fe5c0c2680] error while decoding MB 106 62, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 23 35, bytestream -16
+[h264 @ 0x79fe5cb714c0] error while decoding MB 77 29, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 88 36, bytestream -26
+[h264 @ 0x79fe5c2633c0] error while decoding MB 12 41, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 96 46, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 100 44, bytestream -11
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 53 41, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 4 53, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 116 35, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 62 24, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 41 36, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 100 41, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 115 21, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 33 61, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 116 52, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 70 17, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 34 51, bytestream -11
+[h264 @ 0x79fe5c0a1d40] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 0 32, bytestream 53905
+[h264 @ 0x79fe5cd0c940] error while decoding MB 78 61, bytestream -12
+[h264 @ 0x79fe5caa3a80] error while decoding MB 87 14, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 114 52, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 29 8, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 18 53, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 110 9, bytestream -18
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 31 36, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 4 53, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 117 14, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 10 36, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 99 52, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 86 35, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 5 41, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 63 13, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 108 41, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 33 53, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 11 31, bytestream -24
+[h264 @ 0x79fe5c23db40] error while decoding MB 112 52, bytestream -8
+[h264 @ 0x79fe5c084300] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c084300] error while decoding MB 0 32, bytestream 43630
+[h264 @ 0x79fe5c084300] error while decoding MB 107 39, bytestream -28
+[h264 @ 0x79fe5c052880] error while decoding MB 9 52, bytestream -16
+[h264 @ 0x79fe5cdda380] error while decoding MB 67 36, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 61 36, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 52 36, bytestream -16
+[h264 @ 0x79fe5c052880] error while decoding MB 46 41, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 56 41, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 73 4, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 71 36, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 98 40, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 94 35, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 45 10, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 51 52, bytestream -7
+[h264 @ 0x79fe5c0ddfc0] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 0 42, bytestream 7008
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 100 30, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 4 53, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 65 26, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 85 40, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 81 26, bytestream -12
+[h264 @ 0x79fe5caa3a80] error while decoding MB 72 36, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 54 50, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 58 19, bytestream -22
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 23 53, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 55 38, bytestream 289
+[h264 @ 0x79fe5cdda380] error while decoding MB 80 30, bytestream -16
+[h264 @ 0x79fe5c071880] error while decoding MB 107 51, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 111 35, bytestream -22
+[h264 @ 0x79fe5c071880] error while decoding MB 84 26, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 94 35, bytestream -22
+[h264 @ 0x79fe5c2633c0] error while decoding MB 19 36, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 12 31, bytestream -24
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 112 35, bytestream -24
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 95 3, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 49 35, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 69 48, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 99 3, bytestream -16
+[h264 @ 0x79fe5caa3a80] left block unavailable for requested intra mode
+[h264 @ 0x79fe5caa3a80] error while decoding MB 0 42, bytestream 17777
+[h264 @ 0x79fe5cb714c0] error while decoding MB 103 41, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 95 3, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 3 42, bytestream -22
+[h264 @ 0x79fe5c071880] error while decoding MB 35 31, bytestream -30
+[h264 @ 0x79fe5c052880] error while decoding MB 77 13, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 97 35, bytestream -8
+[h264 @ 0x79fe5c0c2680] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0c2680] error while decoding MB 0 41, bytestream 19215
+[h264 @ 0x79fe5c084300] error while decoding MB 106 41, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 0 18, bytestream 36385
+[h264 @ 0x79fe5c0afb00] error while decoding MB 78 50, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 41 36, bytestream -16
+[h264 @ 0x79fe5c2633c0] error while decoding MB 12 31, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 93 41, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 77 26, bytestream -22
+[h264 @ 0x79fe5cb714c0] error while decoding MB 62 41, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 54 52, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 56 36, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 11 41, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 0 35, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 4 53, bytestream -9
+[h264 @ 0x79fe5c0c2680] error while decoding MB 92 40, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 31 41, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 66 35, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 77 59, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 114 21, bytestream -24
+[h264 @ 0x79fe5cb714c0] error while decoding MB 37 41, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 24 36, bytestream -18
+[h264 @ 0x79fe5cd0c940] error while decoding MB 117 29, bytestream -20
+[h264 @ 0x79fe5c071880] error while decoding MB 59 31, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 92 35, bytestream -20
+[h264 @ 0x79fe5c23db40] error while decoding MB 10 41, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 112 34, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 34 27, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 86 52, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 56 36, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 68 40, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 60 36, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 5 41, bytestream -28
+[h264 @ 0x79fe5cdda380] error while decoding MB 14 50, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 2 41, bytestream -22
+[h264 @ 0x79fe5c23db40] error while decoding MB 95 40, bytestream -16
+[h264 @ 0x79fe5c2633c0] error while decoding MB 108 35, bytestream -14
+[h264 @ 0x79fe5c0c2680] error while decoding MB 116 35, bytestream -8
+[ WARN:24@45624.615] global cap_ffmpeg_impl.hpp:453 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30099.105690 ms
+[h264 @ 0x79fe5cdda380] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cdda380] error while decoding MB 0 20, bytestream 67957
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 96 51, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 108 35, bytestream -16
+[h264 @ 0x79fe5cdda380] error while decoding MB 42 41, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 67 36, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 87 36, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 113 41, bytestream -11
+[h264 @ 0x79fe5c0c2680] error while decoding MB 35 35, bytestream -20
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 44 36, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 17 42, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 39 35, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 37 36, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 54 42, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 90 52, bytestream -12
+[h264 @ 0x79fe5c052880] error while decoding MB 26 35, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 78 52, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 78 36, bytestream -18
+[h264 @ 0x79fe5c052880] error while decoding MB 0 36, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 110 35, bytestream -22
+[h264 @ 0x79fe5c23db40] error while decoding MB 4 41, bytestream -20
+[h264 @ 0x79fe5c0afb00] error while decoding MB 76 41, bytestream -20
+[h264 @ 0x79fe5c9d6040] error while decoding MB 117 50, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 48 36, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 48 41, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 28 35, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 38 51, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 88 52, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 51 41, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 77 35, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 7 52, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 33 36, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 105 14, bytestream -38
+[h264 @ 0x79fe5c084300] error while decoding MB 76 31, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 101 41, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 7 54, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 118 52, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 30 53, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 19 10, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 21 36, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 4 15, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 23 48, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 58 35, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 113 19, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 97 35, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 104 14, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 20 36, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 104 35, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 72 61, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 104 3, bytestream -24
+[h264 @ 0x79fe5c250780] error while decoding MB 95 35, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 104 41, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 25 10, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 91 31, bytestream -24
+[h264 @ 0x79fe5c9d6040] error while decoding MB 115 54, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 18 53, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 31 45, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 36 41, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 104 40, bytestream -6
+[h264 @ 0x79fe5c2633c0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c2633c0] error while decoding MB 0 36, bytestream 16332
+[h264 @ 0x79fe5c23db40] error while decoding MB 40 53, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 90 31, bytestream -22
+[h264 @ 0x79fe5c250780] error while decoding MB 62 52, bytestream -12
+[h264 @ 0x79fe5c0c2680] error while decoding MB 99 35, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 81 42, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 79 4, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 69 35, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 94 52, bytestream -6
+[h264 @ 0x79fe5c2633c0] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c2633c0] error while decoding MB 0 37, bytestream 5228
+[h264 @ 0x79fe5c0afb00] error while decoding MB 88 47, bytestream -10
+[h264 @ 0x79fe5caa3a80] error while decoding MB 73 41, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 88 35, bytestream -26
+[h264 @ 0x79fe5cb714c0] error while decoding MB 56 57, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 54 41, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 0 41, bytestream -18
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 99 50, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 98 35, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 102 41, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 8 42, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 113 14, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 2 31, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 4 53, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 3 53, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 75 17, bytestream -18
+[h264 @ 0x79fe5c071880] error while decoding MB 80 35, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 37 41, bytestream -13
+[h264 @ 0x79fe5c0afb00] error while decoding MB 2 41, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 18 42, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 0 36, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 13 22, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 115 35, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 74 41, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 49 51, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 114 21, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 65 36, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 93 41, bytestream -6
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-15-21_1.jpg
+[DELETE] Old: 2025-11-26_09-02-44_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-15-23_2.jpg
+[DELETE] Old: 2025-11-26_09-02-43_1.jpg
+[CLEANUP] Drive cleanup done.
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-15-24_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_15-15-21.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_15-15-21.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_10-29-19.mp4
+[DELETE] Old: 2025-11-27_10-29-20_3.jpg
+[DELETE] Old: 2025-11-27_10-29-19_2.jpg
+[DELETE] Old: 2025-11-27_10-29-19_1.jpg
+[DELETE] Old: 2025-11-27_10-13-37.mp4
+[DELETE] Old: 2025-11-27_10-13-37_1.jpg
+[DELETE] Old: 2025-11-27_10-06-44.mp4
+[DELETE] Old: 2025-11-27_10-06-47_2.jpg
+[DELETE] Old: 2025-11-27_10-06-44_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_16-54-41.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_16-54-41_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_16-54-42_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_16-54-41.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_16-54-41.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_11-33-34.mp4
+[DELETE] Old: 2025-11-27_11-33-35_2.jpg
+[DELETE] Old: 2025-11-27_11-33-35_3.jpg
+[DELETE] Old: 2025-11-27_11-33-34_1.jpg
+[DELETE] Old: 2025-11-27_11-21-40.mp4
+[DELETE] Old: 2025-11-27_11-21-42_3.jpg
+[DELETE] Old: 2025-11-27_11-21-40_2.jpg
+[DELETE] Old: 2025-11-27_11-21-40_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_17-18-32.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-18-32_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-18-33_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-18-34_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_17-18-32.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-18-32.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_17-46-16.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-46-16_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-46-17_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-46-18_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_17-46-16.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_17-46-16.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_12-27-26.mp4
+[DELETE] Old: 2025-11-27_12-27-28_3.jpg
+[DELETE] Old: 2025-11-27_12-27-28_2.jpg
+[DELETE] Old: 2025-11-27_12-27-26_1.jpg
+[DELETE] Old: 2025-11-27_12-27-15.mp4
+[DELETE] Old: 2025-11-27_12-27-17_3.jpg
+[DELETE] Old: 2025-11-27_12-27-16_2.jpg
+[DELETE] Old: 2025-11-27_12-27-15_1.jpg
+[DELETE] Old: 2025-11-27_12-16-09.mp4
+[DELETE] Old: 2025-11-27_12-16-11_3.jpg
+[DELETE] Old: 2025-11-27_12-16-10_2.jpg
+[DELETE] Old: 2025-11-27_12-16-09_1.jpg
+[DELETE] Old: 2025-11-27_12-15-15.mp4
+[DELETE] Old: 2025-11-27_12-15-15_1.jpg
+[DELETE] Old: 2025-11-27_12-12-33.mp4
+[DELETE] Old: 2025-11-27_12-12-37_3.jpg
+[DELETE] Old: 2025-11-27_12-12-36_2.jpg
+[DELETE] Old: 2025-11-27_12-12-33_1.jpg
+[DELETE] Old: 2025-11-27_12-12-17.mp4
+[DELETE] Old: 2025-11-27_12-12-18_3.jpg
+[DELETE] Old: 2025-11-27_12-12-17_2.jpg
+[DELETE] Old: 2025-11-27_12-12-17_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_18-11-46.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-11-46_1.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_18-11-46.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-11-46.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_18-58-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-58-39_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-58-40_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-58-41_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-12.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-58-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-12_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-13_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-14_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-45.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-12.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-45_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-46_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-47_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_19-00-20.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_18-59-45.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_19-00-20_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_19-00-21_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_19-00-22_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_19-00-20.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_19-00-20.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_13-25-32.mp4
+[DELETE] Old: 2025-11-27_13-25-37_3.jpg
+[DELETE] Old: 2025-11-27_13-25-33_2.jpg
+[DELETE] Old: 2025-11-27_13-25-32_1.jpg
+[DELETE] Old: 2025-11-27_13-12-21.mp4
+[DELETE] Old: 2025-11-27_13-12-21_2.jpg
+[DELETE] Old: 2025-11-27_13-12-21_1.jpg
+[DELETE] Old: 2025-11-27_13-11-36.mp4
+[DELETE] Old: 2025-11-27_13-11-36_1.jpg
+[DELETE] Old: 2025-11-27_12-41-59.mp4
+[DELETE] Old: 2025-11-27_12-42-00_3.jpg
+[DELETE] Old: 2025-11-27_12-42-00_2.jpg
+[DELETE] Old: 2025-11-27_12-41-59_1.jpg
+[DELETE] Old: 2025-11-27_12-41-22.mp4
+[DELETE] Old: 2025-11-27_12-41-22_2.jpg
+[DELETE] Old: 2025-11-27_12-41-22_1.jpg
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_20-38-29.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_20-38-29_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_20-38-30_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_20-38-31_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_20-38-29.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_20-38-29.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-27_15-04-09.mp4
+[DELETE] Old: 2025-11-27_15-04-11_3.jpg
+[DELETE] Old: 2025-11-27_15-04-10_2.jpg
+[DELETE] Old: 2025-11-27_15-04-09_1.jpg
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-07_22-13-31.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_22-13-31_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_22-13-33_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-07_22-13-31.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-07_22-13-31.mp4
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-16.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-16_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-17_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_00-29-16.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-24.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-16.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-24_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-25_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_00-29-24.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_00-29-24.mp4
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[h264 @ 0x79fe5caa3a80] error while decoding MB 77 59, bytestream -14
+[h264 @ 0x79fe5c0c2680] error while decoding MB 45 36, bytestream -14
+[h264 @ 0x79fe5cdda380] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cdda380] error while decoding MB 0 32, bytestream 43948
+[h264 @ 0x79fe5c071880] error while decoding MB 40 53, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 38 52, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 112 35, bytestream -22
+[h264 @ 0x79fe5c23db40] error while decoding MB 55 35, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 2 48, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 0 62, bytestream -18
+[h264 @ 0x79fe5cdda380] error while decoding MB 30 9, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 72 55, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 113 35, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 105 52, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 83 52, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 69 19, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 53 31, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 98 23, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 21 41, bytestream -22
+[h264 @ 0x79fe5c052880] error while decoding MB 37 31, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 91 23, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 107 40, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 10 36, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 51 52, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 98 17, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 16 36, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 82 13, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 85 41, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 7 47, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 49 50, bytestream -14
+[h264 @ 0x79fe5c0c2680] error while decoding MB 68 3, bytestream -18
+[h264 @ 0x79fe5c052880] error while decoding MB 36 53, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 97 11, bytestream -18
+[h264 @ 0x79fe5cd0c940] error while decoding MB 72 36, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 52 35, bytestream -14
+[h264 @ 0x79fe5c9d6040] error while decoding MB 27 36, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 108 40, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 93 41, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 111 35, bytestream -20
+[h264 @ 0x79fe5cdda380] error while decoding MB 81 35, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 109 61, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 30 36, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 6 54, bytestream -28
+[h264 @ 0x79fe5c9d6040] error while decoding MB 70 30, bytestream -20
+[h264 @ 0x79fe5caa3a80] error while decoding MB 72 35, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 100 48, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 59 30, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 113 41, bytestream -22
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 57 35, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 55 44, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 92 35, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 62 31, bytestream -24
+[h264 @ 0x79fe5c0afb00] error while decoding MB 35 36, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 72 41, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 45 36, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 52 9, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 88 41, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 29 42, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 96 41, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 65 44, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 7 36, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 56 36, bytestream -24
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 8 9, bytestream -22
+[h264 @ 0x79fe5c071880] error while decoding MB 78 36, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 68 42, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 53 20, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 93 36, bytestream -7
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 1 44, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 70 60, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 6 38, bytestream -22
+[h264 @ 0x79fe5cb714c0] error while decoding MB 112 36, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 18 42, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 111 39, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 13 54, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 35 38, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 3 47, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 2 41, bytestream -16
+[h264 @ 0x79fe5cd0c940] error while decoding MB 42 48, bytestream -14
+[h264 @ 0x79fe5cdda380] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cdda380] error while decoding MB 0 5, bytestream 94305
+[h264 @ 0x79fe5c2633c0] error while decoding MB 71 43, bytestream -16
+[h264 @ 0x79fe5c0afb00] error while decoding MB 18 28, bytestream -16
+[h264 @ 0x79fe5c084300] error while decoding MB 45 51, bytestream -22
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 10 51, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 15 48, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 5 48, bytestream -10
+[h264 @ 0x79fe5c9d6040] error while decoding MB 71 55, bytestream -6
+[h264 @ 0x79fe5c250780] cabac decode of qscale diff failed at 8 40
+[h264 @ 0x79fe5c250780] error while decoding MB 8 40, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 77 47, bytestream -28
+[h264 @ 0x79fe5c052880] error while decoding MB 27 48, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 21 47, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 65 47, bytestream -26
+[h264 @ 0x79fe5c9d6040] error while decoding MB 80 47, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 110 39, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 10 47, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 0 47, bytestream 8168
+[h264 @ 0x79fe5cdda380] error while decoding MB 49 39, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 111 45, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 16 53, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 7 39, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 33 53, bytestream -16
+[h264 @ 0x79fe5c9d6040] error while decoding MB 30 46, bytestream -26
+[h264 @ 0x79fe5c23db40] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c23db40] error while decoding MB 0 42, bytestream 32724
+[h264 @ 0x79fe5c071880] cabac decode of qscale diff failed at 6 41
+[h264 @ 0x79fe5c071880] error while decoding MB 6 41, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 20 48, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 50 40, bytestream -16
+[h264 @ 0x79fe5cb714c0] error while decoding MB 20 48, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 64 40, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 106 40, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 32 48, bytestream -18
+[h264 @ 0x79fe5c0c2680] error while decoding MB 93 40, bytestream -16
+[h264 @ 0x79fe5c23db40] error while decoding MB 41 41, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 25 35, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 93 46, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 119 23, bytestream -22
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 96 28, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 55 46, bytestream -26
+[h264 @ 0x79fe5c071880] error while decoding MB 91 46, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 27 30, bytestream -28
+[h264 @ 0x79fe5caa3a80] error while decoding MB 3 53, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 29 31, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 5 49, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 48 38, bytestream -18
+[h264 @ 0x79fe5c250780] error while decoding MB 69 54, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 102 61, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 24 49, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 28 49, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 30 43, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 12 55, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 6 60, bytestream -7
+[h264 @ 0x79fe5caa3a80] error while decoding MB 41 49, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 15 49, bytestream -26
+[h264 @ 0x79fe5cb714c0] error while decoding MB 29 54, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 5 49, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 111 39, bytestream -34
+[h264 @ 0x79fe5c250780] error while decoding MB 64 53, bytestream -10
+[h264 @ 0x79fe5c071880] error while decoding MB 12 53, bytestream -28
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 8 48, bytestream -28
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 37 47, bytestream -34
+[h264 @ 0x79fe5c052880] error while decoding MB 11 57, bytestream -20
+[h264 @ 0x79fe5cdda380] error while decoding MB 27 42, bytestream -16
+[h264 @ 0x79fe5c071880] error while decoding MB 45 52, bytestream -12
+[h264 @ 0x79fe5caa3a80] error while decoding MB 23 60, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 35 45, bytestream -20
+[h264 @ 0x79fe5caa3a80] error while decoding MB 48 56, bytestream -32
+[h264 @ 0x79fe5c23db40] error while decoding MB 47 40, bytestream -12
+[h264 @ 0x79fe5c23db40] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c23db40] error while decoding MB 0 45, bytestream 15632
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 40 39, bytestream -16
+[h264 @ 0x79fe5c9d6040] error while decoding MB 13 60, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 74 51, bytestream -24
+[h264 @ 0x79fe5c084300] error while decoding MB 105 42, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 29 43, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 26 43, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 1 43, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 61 50, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 71 42, bytestream -6
+[h264 @ 0x79fe5c23db40] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c23db40] error while decoding MB 0 43, bytestream 9728
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 45 47, bytestream -4
+[h264 @ 0x79fe5c9d6040] error while decoding MB 51 42, bytestream -30
+[h264 @ 0x79fe5c9d6040] error while decoding MB 35 56, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 7 42, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 24 42, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 29 42, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 88 42, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 29 42, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 109 41, bytestream -20
+[h264 @ 0x79fe5cb714c0] error while decoding MB 6 49, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 11 42, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 54 48, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 16 43, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 100 57, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 47 43, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 2 43, bytestream -18
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 27 42, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 8 52, bytestream -24
+[h264 @ 0x79fe5c23db40] error while decoding MB 6 50, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 107 41, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 71 60, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 33 42, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 74 41, bytestream -18
+[h264 @ 0x79fe5caa3a80] error while decoding MB 29 48, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 1 44, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 34 43, bytestream -24
+[h264 @ 0x79fe5cd0c940] error while decoding MB 1 63, bytestream -20
+[h264 @ 0x79fe5caa3a80] error while decoding MB 2 43, bytestream -30
+[h264 @ 0x79fe5c2633c0] error while decoding MB 49 43, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 84 50, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 10 43, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 39 50, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 14 42, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 23 45, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 40 52, bytestream -10
+[h264 @ 0x79fe5c2633c0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c2633c0] error while decoding MB 0 44, bytestream 16737
+[h264 @ 0x79fe5c23db40] error while decoding MB 28 64, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 53 38, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 52 50, bytestream -24
+[h264 @ 0x79fe5c052880] error while decoding MB 62 57, bytestream -20
+[h264 @ 0x79fe5cd0c940] error while decoding MB 51 42, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 42 50, bytestream -20
+[h264 @ 0x79fe5c250780] error while decoding MB 77 57, bytestream -26
+[h264 @ 0x79fe5cd0c940] error while decoding MB 28 58, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 113 37, bytestream -13
+[h264 @ 0x79fe5c9d6040] error while decoding MB 95 42, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 18 50, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 43 42, bytestream -26
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 72 49, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 37 42, bytestream -31
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 44 42, bytestream -32
+[h264 @ 0x79fe5caa3a80] error while decoding MB 33 42, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 49 49, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 44 42, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 51 43, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 36 16, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 38 39, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 22 51, bytestream -9
+[h264 @ 0x79fe5cdda380] error while decoding MB 114 42, bytestream -17
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 8 50, bytestream -24
+[h264 @ 0x79fe5c250780] error while decoding MB 35 57, bytestream -22
+[h264 @ 0x79fe5c0ddfc0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 0 43, bytestream 40048
+[h264 @ 0x79fe5c2633c0] error while decoding MB 25 49, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 77 43, bytestream -8
+[h264 @ 0x79fe5c0afb00] error while decoding MB 68 51, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 43 43, bytestream -30
+[h264 @ 0x79fe5c052880] error while decoding MB 71 43, bytestream -26
+[h264 @ 0x79fe5c23db40] error while decoding MB 29 43, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 20 43, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 62 42, bytestream -10
+[h264 @ 0x79fe5cdda380] error while decoding MB 117 31, bytestream -20
+[h264 @ 0x79fe5c084300] error while decoding MB 64 58, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 33 58, bytestream -16
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 78 16, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 49 44, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 43 44, bytestream -18
+[h264 @ 0x79fe5c084300] error while decoding MB 35 44, bytestream -22
+[h264 @ 0x79fe5cd0c940] error while decoding MB 105 43, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 92 43, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 24 44, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 57 44, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 92 39, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 7 39, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 11 58, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 32 43, bytestream -26
+[h264 @ 0x79fe5cb714c0] error while decoding MB 76 50, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 34 51, bytestream -18
+[h264 @ 0x79fe5c052880] error while decoding MB 36 46, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 31 46, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 98 45, bytestream -6
+[h264 @ 0x79fe5c0c2680] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0c2680] error while decoding MB 0 46, bytestream 2041
+[h264 @ 0x79fe5cd0c940] error while decoding MB 77 44, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 42 53, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 20 60, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 2 45, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 13 34, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 59 40, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 52 44, bytestream -18
+[h264 @ 0x79fe5cdda380] error while decoding MB 1 53, bytestream -18
+[h264 @ 0x79fe5c2633c0] error while decoding MB 1 52, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 65 51, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 44 51, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 24 33, bytestream -12
+[h264 @ 0x79fe5c052880] error while decoding MB 49 44, bytestream -24
+[h264 @ 0x79fe5c9d6040] error while decoding MB 74 43, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 1 44, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 44 51, bytestream -14
+[h264 @ 0x79fe5c084300] error while decoding MB 51 52, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 15 44, bytestream -22
+[h264 @ 0x79fe5cd0c940] error while decoding MB 25 44, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 31 44, bytestream -24
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 34 4, bytestream -22
+[h264 @ 0x79fe5c0c2680] cabac decode of qscale diff failed at 47 21
+[h264 @ 0x79fe5c0c2680] error while decoding MB 47 21, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 22 51, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 44 39, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 102 46, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 75 46, bytestream -16
+[h264 @ 0x79fe5c9d6040] error while decoding MB 72 41, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 72 54, bytestream -26
+[h264 @ 0x79fe5c0afb00] error while decoding MB 100 43, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 6 62, bytestream -26
+[h264 @ 0x79fe5c0afb00] error while decoding MB 16 46, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 42 15, bytestream -32
+[h264 @ 0x79fe5c052880] error while decoding MB 50 41, bytestream -30
+[h264 @ 0x79fe5cd0c940] error while decoding MB 66 40, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 40 45, bytestream -30
+[h264 @ 0x79fe5c0afb00] error while decoding MB 39 46, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 50 46, bytestream -13
+[h264 @ 0x79fe5c0afb00] error while decoding MB 11 46, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 27 64, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 22 30, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 86 44, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 56 60, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 40 45, bytestream -32
+[h264 @ 0x79fe5c0c2680] error while decoding MB 105 44, bytestream -6
+[h264 @ 0x79fe5c0a1d40] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 0 40, bytestream 31151
+[h264 @ 0x79fe5c071880] error while decoding MB 89 43, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 68 51, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 63 39, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 62 58, bytestream -14
+[h264 @ 0x79fe5c2633c0] error while decoding MB 14 44, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 32 52, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 113 38, bytestream -28
+[h264 @ 0x79fe5c9d6040] error while decoding MB 48 43, bytestream -28
+[h264 @ 0x79fe5c0c2680] error while decoding MB 103 57, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 54 56, bytestream -10
+[h264 @ 0x79fe5c250780] error while decoding MB 28 43, bytestream -26
+[h264 @ 0x79fe5c250780] error while decoding MB 66 45, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 1 41, bytestream -32
+[h264 @ 0x79fe5cdda380] error while decoding MB 47 45, bytestream -5
+[h264 @ 0x79fe5cb714c0] error while decoding MB 34 41, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 52 45, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 82 60, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 26 60, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 71 44, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 20 40, bytestream -22
+[h264 @ 0x79fe5c250780] error while decoding MB 32 59, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 70 51, bytestream -24
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 114 38, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 9 52, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 62 43, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 75 51, bytestream -22
+[h264 @ 0x79fe5c052880] error while decoding MB 105 51, bytestream -14
+[h264 @ 0x79fe5c0afb00] error while decoding MB 41 52, bytestream -10
+[h264 @ 0x79fe5c0afb00] error while decoding MB 25 43, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 112 10, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 118 42, bytestream -10
+[h264 @ 0x79fe5c052880] error while decoding MB 9 52, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 8 52, bytestream -24
+[h264 @ 0x79fe5c0c2680] error while decoding MB 44 44, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 18 51, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 49 51, bytestream -20
+[h264 @ 0x79fe5c23db40] error while decoding MB 40 44, bytestream -24
+[h264 @ 0x79fe5cdda380] error while decoding MB 23 44, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 109 43, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 74 51, bytestream -24
+[h264 @ 0x79fe5c084300] error while decoding MB 38 51, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 17 43, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 68 50, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 112 38, bytestream -18
+[h264 @ 0x79fe5c071880] error while decoding MB 43 43, bytestream -28
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 50 50, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 95 61, bytestream -20
+[h264 @ 0x79fe5c071880] error while decoding MB 31 43, bytestream -13
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 15 43, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 32 57, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 8 32, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 29 42, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 48 50, bytestream -8
+[h264 @ 0x79fe5c0c2680] error while decoding MB 85 42, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 44 51, bytestream -12
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 18 42, bytestream -28
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 80 24, bytestream -18
+[h264 @ 0x79fe5c0afb00] error while decoding MB 27 57, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 107 41, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 64 48, bytestream -8
+[h264 @ 0x79fe5c084300] error while decoding MB 78 57, bytestream -7
+[h264 @ 0x79fe5c250780] error while decoding MB 27 41, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 56 50, bytestream -16
+[h264 @ 0x79fe5cd0c940] error while decoding MB 106 48, bytestream -12
+[h264 @ 0x79fe5c084300] error while decoding MB 5 49, bytestream -11
+[h264 @ 0x79fe5c2633c0] error while decoding MB 2 49, bytestream -14
+[h264 @ 0x79fe5c0c2680] error while decoding MB 14 42, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 13 50, bytestream -30
+[h264 @ 0x79fe5c052880] error while decoding MB 8 31, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 27 42, bytestream -12
+[h264 @ 0x79fe5c9d6040] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c9d6040] error while decoding MB 0 43, bytestream 19826
+[h264 @ 0x79fe5c0c2680] error while decoding MB 26 49, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 56 41, bytestream -12
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_05-33-28.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_05-33-28_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_05-33-29_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_05-33-28.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_05-33-28.mp4
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_06-52-55.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-52-55_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-52-56_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_06-52-55.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-52-55.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_06-54-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-54-48_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-54-49_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-54-50_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_06-54-48.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_06-55-25.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-54-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-55-25_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-55-26_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-55-27_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_06-55-25.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_06-55-25.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_01-07-34.mp4
+[DELETE] Old: 2025-11-28_01-07-36_3.jpg
+[DELETE] Old: 2025-11-28_01-07-35_2.jpg
+[DELETE] Old: 2025-11-28_01-07-35_1.jpg
+[DELETE] Old: 2025-11-28_01-07-22.mp4
+[DELETE] Old: 2025-11-28_01-07-22_1.jpg
+[ERROR] Cleanup error: <HttpError 503 when requesting https://www.googleapis.com/drive/v2/files/1slSuK1R91V5S4uK4fO1DT8CThxjTBXmk? returned "Transient failure". Details: "[{'message': 'Transient failure', 'domain': 'global', 'reason': 'transientError'}]">
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_07-53-07.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-53-07_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-53-08_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-53-09_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_07-53-07.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-53-07.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_07-57-45.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-57-45_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-57-46_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-57-47_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_07-57-45.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_07-57-45.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_02-00-58.mp4
+[DELETE] Old: 2025-11-28_02-01-02_3.jpg
+[DELETE] Old: 2025-11-28_02-01-01_2.jpg
+[DELETE] Old: 2025-11-28_02-00-58_1.jpg
+[DELETE] Old: 2025-11-28_02-00-50.mp4
+[DELETE] Old: 2025-11-28_02-00-51_2.jpg
+[DELETE] Old: 2025-11-28_02-00-50_1.jpg
+[DELETE] Old: 2025-11-28_01-59-48.mp4
+[DELETE] Old: 2025-11-28_01-59-48_1.jpg
+[DELETE] Old: 2025-11-28_01-59-39.mp4
+[DELETE] Old: 2025-11-28_01-59-41_3.jpg
+[DELETE] Old: 2025-11-28_01-59-39_2.jpg
+[DELETE] Old: 2025-11-28_01-59-39_1.jpg
+[DELETE] Old: 2025-11-28_01-07-22_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-17-01.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-17-01_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-17-02_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-17-01.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-17-01.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-35.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-35_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-36_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-37_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-18-35.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-35.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-57.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-57_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-58_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-59_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-18-57.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-18-57.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-39_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-40_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-41_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-19-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-39.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-51.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-51_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-52_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-19-51.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-19-51.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-20-03.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-20-04_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-20-05_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-20-06_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-20-03.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-20-03.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-18.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-18_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-19_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-20_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-55-18.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-36.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-18.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-36_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-37_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-38_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_08-55-36.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_08-55-36.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_02-49-04.mp4
+[DELETE] Old: 2025-11-28_02-49-06_3.jpg
+[DELETE] Old: 2025-11-28_02-49-05_2.jpg
+[DELETE] Old: 2025-11-28_02-49-04_1.jpg
+[DELETE] Old: 2025-11-28_02-48-08.mp4
+[DELETE] Old: 2025-11-28_02-48-10_3.jpg
+[DELETE] Old: 2025-11-28_02-48-09_2.jpg
+[DELETE] Old: 2025-11-28_02-48-08_1.jpg
+[DELETE] Old: 2025-11-28_02-41-49.mp4
+[DELETE] Old: 2025-11-28_02-41-49_1.jpg
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_04-23-50.mp4
+[DELETE] Old: 2025-11-28_04-23-52_3.jpg
+[DELETE] Old: 2025-11-28_04-23-51_2.jpg
+[DELETE] Old: 2025-11-28_04-23-51_1.jpg
+[DELETE] Old: 2025-11-28_04-16-18.mp4
+[DELETE] Old: 2025-11-28_04-16-23_3.jpg
+[DELETE] Old: 2025-11-28_04-16-19_2.jpg
+[DELETE] Old: 2025-11-28_04-16-18_1.jpg
+[CLEANUP] Drive cleanup done.
+[CLEANUP] Running background cleanup...
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_11-34-45.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-34-45_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-34-47_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-34-48_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_11-34-45.mp4
+[h264 @ 0x79fe5cd0c940] error while decoding MB 111 56, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 73 41, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 41 18, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 49 49, bytestream -16
+[h264 @ 0x79fe5c0afb00] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c0afb00] error while decoding MB 0 11, bytestream 103275
+[h264 @ 0x79fe5c9d6040] error while decoding MB 8 48, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 43 40, bytestream -12
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 18 56, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 9 51, bytestream -10
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 57 42, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 59 41, bytestream -16
+[h264 @ 0x79fe5c0c2680] error while decoding MB 41 43, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 49 42, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 47 41, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 57 34, bytestream -16
+[h264 @ 0x79fe5cdda380] error while decoding MB 14 39, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 20 55, bytestream -12
+[h264 @ 0x79fe5caa3a80] error while decoding MB 23 46, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 66 37, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 17 39, bytestream -16
+[h264 @ 0x79fe5c250780] error while decoding MB 28 14, bytestream -28
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 20 51, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 50 60, bytestream -16
+[h264 @ 0x79fe5cb714c0] error while decoding MB 17 45, bytestream -20
+[h264 @ 0x79fe5cb714c0] error while decoding MB 45 45, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 35 44, bytestream -42
+[h264 @ 0x79fe5c23db40] error while decoding MB 50 59, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 20 39, bytestream -26
+[h264 @ 0x79fe5c23db40] error while decoding MB 20 52, bytestream -8
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 7 52, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 35 39, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 73 46, bytestream -18
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-34-45.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_11-35-15.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-35-15_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-35-16_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-35-17_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_11-35-15.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-35-15.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_11-39-56.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-39-56_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-39-57_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-39-58_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_11-39-56.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_11-39-56.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_06-36-39.mp4
+[DELETE] Old: 2025-11-28_06-36-40_3.jpg
+[DELETE] Old: 2025-11-28_06-36-39_2.jpg
+[DELETE] Old: 2025-11-28_06-36-39_1.jpg
+[DELETE] Old: 2025-11-28_06-35-26.mp4
+[DELETE] Old: 2025-11-28_06-35-27_3.jpg
+[DELETE] Old: 2025-11-28_06-35-27_2.jpg
+[DELETE] Old: 2025-11-28_06-35-26_1.jpg
+[DELETE] Old: 2025-11-28_06-35-13.mp4
+[DELETE] Old: 2025-11-28_06-35-16_2.jpg
+[DELETE] Old: 2025-11-28_06-35-13_1.jpg
+[DELETE] Old: 2025-11-28_06-34-59.mp4
+[DELETE] Old: 2025-11-28_06-35-00_3.jpg
+[DELETE] Old: 2025-11-28_06-34-59_2.jpg
+[DELETE] Old: 2025-11-28_06-34-59_1.jpg
+[DELETE] Old: 2025-11-28_06-34-45.mp4
+[DELETE] Old: 2025-11-28_06-34-48_3.jpg
+[DELETE] Old: 2025-11-28_06-34-47_2.jpg
+[DELETE] Old: 2025-11-28_06-34-45_1.jpg
+[DELETE] Old: 2025-11-28_06-33-34.mp4
+[DELETE] Old: 2025-11-28_06-33-38_3.jpg
+[DELETE] Old: 2025-11-28_06-33-35_2.jpg
+[DELETE] Old: 2025-11-28_06-33-34_1.jpg
+[DELETE] Old: 2025-11-28_06-31-37.mp4
+[DELETE] Old: 2025-11-28_06-31-38_2.jpg
+[DELETE] Old: 2025-11-28_06-31-37_1.jpg
+[DELETE] Old: 2025-11-28_06-29-55.mp4
+[DELETE] Old: 2025-11-28_06-29-57_3.jpg
+[DELETE] Old: 2025-11-28_06-29-56_2.jpg
+[DELETE] Old: 2025-11-28_06-29-55_1.jpg
+[DELETE] Old: 2025-11-28_06-24-51.mp4
+[DELETE] Old: 2025-11-28_06-24-52_3.jpg
+[DELETE] Old: 2025-11-28_06-24-51_2.jpg
+[DELETE] Old: 2025-11-28_06-24-51_1.jpg
+[DELETE] Old: 2025-11-28_06-24-17.mp4
+[DELETE] Old: 2025-11-28_06-24-19_3.jpg
+[DELETE] Old: 2025-11-28_06-24-18_2.jpg
+[DELETE] Old: 2025-11-28_06-24-17_1.jpg
+[DELETE] Old: 2025-11-28_06-22-11.mp4
+[DELETE] Old: 2025-11-28_06-22-12_3.jpg
+[DELETE] Old: 2025-11-28_06-22-11_2.jpg
+[DELETE] Old: 2025-11-28_06-22-11_1.jpg
+[DELETE] Old: 2025-11-28_06-21-58.mp4
+[DELETE] Old: 2025-11-28_06-21-59_3.jpg
+[DELETE] Old: 2025-11-28_06-21-59_2.jpg
+[DELETE] Old: 2025-11-28_06-21-58_1.jpg
+[DELETE] Old: 2025-11-28_06-21-15.mp4
+[DELETE] Old: 2025-11-28_06-21-16_3.jpg
+[DELETE] Old: 2025-11-28_06-21-15_2.jpg
+[DELETE] Old: 2025-11-28_06-21-15_1.jpg
+[DELETE] Old: 2025-11-28_06-20-50.mp4
+[DELETE] Old: 2025-11-28_06-20-52_3.jpg
+[DELETE] Old: 2025-11-28_06-20-51_2.jpg
+[DELETE] Old: 2025-11-28_06-20-50_1.jpg
+[DELETE] Old: 2025-11-28_06-18-16.mp4
+[DELETE] Old: 2025-11-28_06-18-18_3.jpg
+[DELETE] Old: 2025-11-28_06-18-17_2.jpg
+[DELETE] Old: 2025-11-28_06-18-16_1.jpg
+[DELETE] Old: 2025-11-28_06-11-08.mp4
+[DELETE] Old: 2025-11-28_06-11-10_3.jpg
+[DELETE] Old: 2025-11-28_06-11-08_1.jpg
+[DELETE] Old: 2025-11-28_06-11-09_2.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_12-45-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-45-48_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-45-49_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-45-50_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_12-45-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-45-48.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_12-46-11.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-46-11_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-46-12_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-46-13_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_12-46-11.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_12-46-11.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_07-39-57.mp4
+[DELETE] Old: 2025-11-28_07-40-00_3.jpg
+[DELETE] Old: 2025-11-28_07-39-58_2.jpg
+[DELETE] Old: 2025-11-28_07-39-57_1.jpg
+[DELETE] Old: 2025-11-28_07-38-40.mp4
+[DELETE] Old: 2025-11-28_07-38-45_3.jpg
+[DELETE] Old: 2025-11-28_07-38-40_2.jpg
+[DELETE] Old: 2025-11-28_07-38-40_1.jpg
+[DELETE] Old: 2025-11-28_07-37-44.mp4
+[DELETE] Old: 2025-11-28_07-37-49_3.jpg
+[DELETE] Old: 2025-11-28_07-37-45_2.jpg
+[DELETE] Old: 2025-11-28_07-37-44_1.jpg
+[DELETE] Old: 2025-11-28_07-36-56.mp4
+[DELETE] Old: 2025-11-28_07-36-58_3.jpg
+[DELETE] Old: 2025-11-28_07-36-57_2.jpg
+[DELETE] Old: 2025-11-28_07-36-56_1.jpg
+[DELETE] Old: 2025-11-28_07-35-49.mp4
+[DELETE] Old: 2025-11-28_07-35-51_3.jpg
+[DELETE] Old: 2025-11-28_07-35-50_2.jpg
+[DELETE] Old: 2025-11-28_07-35-49_1.jpg
+[DELETE] Old: 2025-11-28_07-35-42.mp4
+[DELETE] Old: 2025-11-28_07-35-42_1.jpg
+[DELETE] Old: 2025-11-28_07-34-31.mp4
+[DELETE] Old: 2025-11-28_07-34-32_3.jpg
+[DELETE] Old: 2025-11-28_07-34-31_2.jpg
+[DELETE] Old: 2025-11-28_07-34-31_1.jpg
+[DELETE] Old: 2025-11-28_07-34-12.mp4
+[DELETE] Old: 2025-11-28_07-34-14_2.jpg
+[DELETE] Old: 2025-11-28_07-34-12_1.jpg
+[DELETE] Old: 2025-11-28_07-33-26.mp4
+[DELETE] Old: 2025-11-28_07-33-29_3.jpg
+[DELETE] Old: 2025-11-28_07-33-29_2.jpg
+[DELETE] Old: 2025-11-28_07-33-26_1.jpg
+[DELETE] Old: 2025-11-28_07-32-59.mp4
+[DELETE] Old: 2025-11-28_07-33-00_2.jpg
+[DELETE] Old: 2025-11-28_07-33-01_3.jpg
+[DELETE] Old: 2025-11-28_07-32-59_1.jpg
+[DELETE] Old: 2025-11-28_07-31-51.mp4
+[DELETE] Old: 2025-11-28_07-31-57_3.jpg
+[DELETE] Old: 2025-11-28_07-31-56_2.jpg
+[DELETE] Old: 2025-11-28_07-31-51_1.jpg
+[DELETE] Old: 2025-11-28_07-31-09.mp4
+[DELETE] Old: 2025-11-28_07-31-10_3.jpg
+[DELETE] Old: 2025-11-28_07-31-09_2.jpg
+[DELETE] Old: 2025-11-28_07-31-09_1.jpg
+[DELETE] Old: 2025-11-28_07-31-03.mp4
+[DELETE] Old: 2025-11-28_07-31-03_1.jpg
+[DELETE] Old: 2025-11-28_07-30-42.mp4
+[DELETE] Old: 2025-11-28_07-30-44_3.jpg
+[DELETE] Old: 2025-11-28_07-30-43_2.jpg
+[DELETE] Old: 2025-11-28_07-30-42_1.jpg
+[DELETE] Old: 2025-11-28_07-30-34.mp4
+[DELETE] Old: 2025-11-28_07-30-34_1.jpg
+[DELETE] Old: 2025-11-28_07-29-34.mp4
+[DELETE] Old: 2025-11-28_07-29-38_3.jpg
+[DELETE] Old: 2025-11-28_07-29-37_2.jpg
+[DELETE] Old: 2025-11-28_07-29-35_1.jpg
+[DELETE] Old: 2025-11-28_07-29-09.mp4
+[DELETE] Old: 2025-11-28_07-29-10_3.jpg
+[DELETE] Old: 2025-11-28_07-29-09_2.jpg
+[DELETE] Old: 2025-11-28_07-29-09_1.jpg
+[DELETE] Old: 2025-11-28_07-28-57.mp4
+[DELETE] Old: 2025-11-28_07-28-58_3.jpg
+[DELETE] Old: 2025-11-28_07-28-58_2.jpg
+[DELETE] Old: 2025-11-28_07-28-57_1.jpg
+[DELETE] Old: 2025-11-28_07-28-44.mp4
+[DELETE] Old: 2025-11-28_07-28-44_1.jpg
+[DELETE] Old: 2025-11-28_07-28-31.mp4
+[DELETE] Old: 2025-11-28_07-28-31_1.jpg
+[DELETE] Old: 2025-11-28_07-28-16.mp4
+[DELETE] Old: 2025-11-28_07-28-17_3.jpg
+[DELETE] Old: 2025-11-28_07-28-16_2.jpg
+[DELETE] Old: 2025-11-28_07-28-16_1.jpg
+[DELETE] Old: 2025-11-28_07-28-10.mp4
+[DELETE] Old: 2025-11-28_07-28-10_1.jpg
+[DELETE] Old: 2025-11-28_07-27-17.mp4
+[DELETE] Old: 2025-11-28_07-27-20_3.jpg
+[DELETE] Old: 2025-11-28_07-27-18_2.jpg
+[DELETE] Old: 2025-11-28_07-27-17_1.jpg
+[DELETE] Old: 2025-11-28_07-26-05.mp4
+[DELETE] Old: 2025-11-28_07-26-07_3.jpg
+[DELETE] Old: 2025-11-28_07-26-06_2.jpg
+[DELETE] Old: 2025-11-28_07-26-05_1.jpg
+[DELETE] Old: 2025-11-28_07-25-01.mp4
+[DELETE] Old: 2025-11-28_07-25-02_3.jpg
+[DELETE] Old: 2025-11-28_07-25-02_2.jpg
+[DELETE] Old: 2025-11-28_07-25-01_1.jpg
+[DELETE] Old: 2025-11-28_07-24-43.mp4
+[DELETE] Old: 2025-11-28_07-24-45_3.jpg
+[DELETE] Old: 2025-11-28_07-24-45_2.jpg
+[DELETE] Old: 2025-11-28_07-24-43_1.jpg
+[DELETE] Old: 2025-11-28_07-23-47.mp4
+[DELETE] Old: 2025-11-28_07-23-49_3.jpg
+[DELETE] Old: 2025-11-28_07-23-48_2.jpg
+[DELETE] Old: 2025-11-28_07-23-47_1.jpg
+[DELETE] Old: 2025-11-28_07-22-34.mp4
+[DELETE] Old: 2025-11-28_07-22-36_3.jpg
+[DELETE] Old: 2025-11-28_07-22-35_2.jpg
+[h264 @ 0x79fe5cb714c0] error while decoding MB 75 56, bytestream -18
+[h264 @ 0x79fe5cb714c0] error while decoding MB 66 53, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 70 60, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 9 56, bytestream -13
+[h264 @ 0x79fe5c0c2680] error while decoding MB 71 4, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 92 50, bytestream -20
+[h264 @ 0x79fe5cb714c0] error while decoding MB 47 49, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 21 49, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 12 4, bytestream -23
+[h264 @ 0x79fe5c250780] error while decoding MB 48 49, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 101 54, bytestream -12
+[h264 @ 0x79fe5c9d6040] error while decoding MB 79 11, bytestream -6
+[h264 @ 0x79fe5cb714c0] error while decoding MB 11 46, bytestream -14
+[DELETE] Old: 2025-11-28_07-22-34_1.jpg
+[DELETE] Old: 2025-11-28_07-22-28.mp4
+[DELETE] Old: 2025-11-28_07-22-28_2.jpg
+[DELETE] Old: 2025-11-28_07-22-28_1.jpg
+[DELETE] Old: 2025-11-28_07-21-37.mp4
+[DELETE] Old: 2025-11-28_07-21-39_3.jpg
+[DELETE] Old: 2025-11-28_07-21-38_2.jpg
+[DELETE] Old: 2025-11-28_07-21-37_1.jpg
+[DELETE] Old: 2025-11-28_07-21-22.mp4
+[DELETE] Old: 2025-11-28_07-21-24_3.jpg
+[DELETE] Old: 2025-11-28_07-21-23_2.jpg
+[DELETE] Old: 2025-11-28_07-21-22_1.jpg
+[DELETE] Old: 2025-11-28_07-20-07.mp4
+[DELETE] Old: 2025-11-28_07-20-09_3.jpg
+[DELETE] Old: 2025-11-28_07-20-08_2.jpg
+[DELETE] Old: 2025-11-28_07-20-07_1.jpg
+[DELETE] Old: 2025-11-28_07-19-12.mp4
+[DELETE] Old: 2025-11-28_07-19-14_3.jpg
+[DELETE] Old: 2025-11-28_07-19-13_2.jpg
+[DELETE] Old: 2025-11-28_07-19-12_1.jpg
+[DELETE] Old: 2025-11-28_07-18-55.mp4
+[DELETE] Old: 2025-11-28_07-18-57_3.jpg
+[DELETE] Old: 2025-11-28_07-18-56_2.jpg
+[DELETE] Old: 2025-11-28_07-18-55_1.jpg
+[DELETE] Old: 2025-11-28_07-18-11.mp4
+[DELETE] Old: 2025-11-28_07-18-12_3.jpg
+[DELETE] Old: 2025-11-28_07-18-11_2.jpg
+[DELETE] Old: 2025-11-28_07-18-11_1.jpg
+[DELETE] Old: 2025-11-28_07-17-54.mp4
+[DELETE] Old: 2025-11-28_07-17-56_3.jpg
+[DELETE] Old: 2025-11-28_07-17-55_2.jpg
+[DELETE] Old: 2025-11-28_07-17-54_1.jpg
+[DELETE] Old: 2025-11-28_07-16-56.mp4
+[DELETE] Old: 2025-11-28_07-16-58_3.jpg
+[DELETE] Old: 2025-11-28_07-16-57_2.jpg
+[DELETE] Old: 2025-11-28_07-16-56_1.jpg
+[DELETE] Old: 2025-11-28_07-16-38.mp4
+[DELETE] Old: 2025-11-28_07-16-39_3.jpg
+[DELETE] Old: 2025-11-28_07-16-38_2.jpg
+[DELETE] Old: 2025-11-28_07-16-38_1.jpg
+[DELETE] Old: 2025-11-28_07-15-50.mp4
+[DELETE] Old: 2025-11-28_07-15-52_3.jpg
+[DELETE] Old: 2025-11-28_07-15-51_2.jpg
+[DELETE] Old: 2025-11-28_07-15-39.mp4
+[DELETE] Old: 2025-11-28_07-15-50_1.jpg
+[DELETE] Old: 2025-11-28_07-15-41_3.jpg
+[DELETE] Old: 2025-11-28_07-15-40_2.jpg
+[DELETE] Old: 2025-11-28_07-15-39_1.jpg
+[DELETE] Old: 2025-11-28_07-14-48.mp4
+[DELETE] Old: 2025-11-28_07-14-50_3.jpg
+[DELETE] Old: 2025-11-28_07-14-49_2.jpg
+[DELETE] Old: 2025-11-28_07-14-48_1.jpg
+[DELETE] Old: 2025-11-28_07-14-43.mp4
+[DELETE] Old: 2025-11-28_07-14-43_1.jpg
+[DELETE] Old: 2025-11-28_07-14-19.mp4
+[DELETE] Old: 2025-11-28_07-14-19_1.jpg
+[DELETE] Old: 2025-11-28_07-14-05.mp4
+[DELETE] Old: 2025-11-28_07-14-07_3.jpg
+[DELETE] Old: 2025-11-28_07-14-06_2.jpg
+[DELETE] Old: 2025-11-28_07-14-05_1.jpg
+[DELETE] Old: 2025-11-28_07-13-07.mp4
+[DELETE] Old: 2025-11-28_07-13-09_3.jpg
+[DELETE] Old: 2025-11-28_07-13-08_2.jpg
+[DELETE] Old: 2025-11-28_07-13-07_1.jpg
+[DELETE] Old: 2025-11-28_07-12-40.mp4
+[DELETE] Old: 2025-11-28_07-12-42_3.jpg
+[DELETE] Old: 2025-11-28_07-12-42_2.jpg
+[DELETE] Old: 2025-11-28_07-12-40_1.jpg
+[DELETE] Old: 2025-11-28_07-12-00.mp4
+[DELETE] Old: 2025-11-28_07-12-01_3.jpg
+[DELETE] Old: 2025-11-28_07-12-01_2.jpg
+[DELETE] Old: 2025-11-28_07-12-00_1.jpg
+[DELETE] Old: 2025-11-28_07-11-40.mp4
+[DELETE] Old: 2025-11-28_07-11-41_3.jpg
+[DELETE] Old: 2025-11-28_07-11-40_2.jpg
+[DELETE] Old: 2025-11-28_07-11-40_1.jpg
+[DELETE] Old: 2025-11-28_07-10-49.mp4
+[DELETE] Old: 2025-11-28_07-10-51_3.jpg
+[DELETE] Old: 2025-11-28_07-10-50_2.jpg
+[DELETE] Old: 2025-11-28_07-10-49_1.jpg
+[DELETE] Old: 2025-11-28_07-10-00.mp4
+[DELETE] Old: 2025-11-28_07-10-02_3.jpg
+[DELETE] Old: 2025-11-28_07-10-01_2.jpg
+[DELETE] Old: 2025-11-28_07-10-00_1.jpg
+[DELETE] Old: 2025-11-28_07-09-27.mp4
+[DELETE] Old: 2025-11-28_07-09-28_3.jpg
+[DELETE] Old: 2025-11-28_07-09-28_2.jpg
+[DELETE] Old: 2025-11-28_07-09-27_1.jpg
+[DELETE] Old: 2025-11-28_07-08-26.mp4
+[DELETE] Old: 2025-11-28_07-08-28_3.jpg
+[DELETE] Old: 2025-11-28_07-08-27_2.jpg
+[DELETE] Old: 2025-11-28_07-08-26_1.jpg
+[DELETE] Old: 2025-11-28_07-07-32.mp4
+[DELETE] Old: 2025-11-28_07-07-34_3.jpg
+[DELETE] Old: 2025-11-28_07-07-33_2.jpg
+[DELETE] Old: 2025-11-28_07-07-32_1.jpg
+[DELETE] Old: 2025-11-28_07-06-41.mp4
+[DELETE] Old: 2025-11-28_07-06-43_3.jpg
+[DELETE] Old: 2025-11-28_07-06-42_2.jpg
+[DELETE] Old: 2025-11-28_07-06-41_1.jpg
+[DELETE] Old: 2025-11-28_07-06-25.mp4
+[DELETE] Old: 2025-11-28_07-06-28_3.jpg
+[DELETE] Old: 2025-11-28_07-06-27_2.jpg
+[DELETE] Old: 2025-11-28_07-06-25_1.jpg
+[DELETE] Old: 2025-11-28_07-05-46.mp4
+[DELETE] Old: 2025-11-28_07-05-47_3.jpg
+[DELETE] Old: 2025-11-28_07-05-46_2.jpg
+[DELETE] Old: 2025-11-28_07-05-46_1.jpg
+[DELETE] Old: 2025-11-28_07-05-32.mp4
+[DELETE] Old: 2025-11-28_07-05-34_3.jpg
+[DELETE] Old: 2025-11-28_07-05-33_2.jpg
+[DELETE] Old: 2025-11-28_07-05-32_1.jpg
+[DELETE] Old: 2025-11-28_07-04-45.mp4
+[DELETE] Old: 2025-11-28_07-04-47_3.jpg
+[DELETE] Old: 2025-11-28_07-04-46_2.jpg
+[DELETE] Old: 2025-11-28_07-04-45_1.jpg
+[DELETE] Old: 2025-11-28_07-03-53.mp4
+[DELETE] Old: 2025-11-28_07-03-53_1.jpg
+[DELETE] Old: 2025-11-28_07-03-55_3.jpg
+[DELETE] Old: 2025-11-28_07-03-54_2.jpg
+[DELETE] Old: 2025-11-28_07-03-06.mp4
+[DELETE] Old: 2025-11-28_07-03-08_3.jpg
+[DELETE] Old: 2025-11-28_07-03-07_2.jpg
+[DELETE] Old: 2025-11-28_07-03-06_1.jpg
+[DELETE] Old: 2025-11-28_07-02-49.mp4
+[DELETE] Old: 2025-11-28_07-02-51_3.jpg
+[DELETE] Old: 2025-11-28_07-02-50_2.jpg
+[DELETE] Old: 2025-11-28_07-02-49_1.jpg
+[DELETE] Old: 2025-11-28_07-02-09.mp4
+[DELETE] Old: 2025-11-28_07-02-10_3.jpg
+[DELETE] Old: 2025-11-28_07-02-10_2.jpg
+[DELETE] Old: 2025-11-28_07-02-09_1.jpg
+[DELETE] Old: 2025-11-28_07-01-46.mp4
+[DELETE] Old: 2025-11-28_07-01-47_3.jpg
+[DELETE] Old: 2025-11-28_07-01-46_2.jpg
+[DELETE] Old: 2025-11-28_07-01-46_1.jpg
+[DELETE] Old: 2025-11-28_07-01-13.mp4
+[DELETE] Old: 2025-11-28_07-01-14_3.jpg
+[DELETE] Old: 2025-11-28_07-01-14_2.jpg
+[DELETE] Old: 2025-11-28_07-01-13_1.jpg
+[DELETE] Old: 2025-11-28_07-00-58.mp4
+[DELETE] Old: 2025-11-28_07-01-00_2.jpg
+[DELETE] Old: 2025-11-28_07-00-58_1.jpg
+[DELETE] Old: 2025-11-28_07-00-38.mp4
+[DELETE] Old: 2025-11-28_07-00-40_3.jpg
+[DELETE] Old: 2025-11-28_07-00-39_2.jpg
+[DELETE] Old: 2025-11-28_07-00-38_1.jpg
+[DELETE] Old: 2025-11-28_06-59-51.mp4
+[DELETE] Old: 2025-11-28_06-59-53_3.jpg
+[DELETE] Old: 2025-11-28_06-59-51_2.jpg
+[DELETE] Old: 2025-11-28_06-59-51_1.jpg
+[DELETE] Old: 2025-11-28_06-59-09.mp4
+[DELETE] Old: 2025-11-28_06-59-11_3.jpg
+[DELETE] Old: 2025-11-28_06-59-09_2.jpg
+[DELETE] Old: 2025-11-28_06-59-09_1.jpg
+[DELETE] Old: 2025-11-28_06-58-25.mp4
+[DELETE] Old: 2025-11-28_06-58-26_3.jpg
+[DELETE] Old: 2025-11-28_06-58-26_2.jpg
+[DELETE] Old: 2025-11-28_06-58-25_1.jpg
+[DELETE] Old: 2025-11-28_06-58-05.mp4
+[DELETE] Old: 2025-11-28_06-58-06_3.jpg
+[DELETE] Old: 2025-11-28_06-58-05_2.jpg
+[DELETE] Old: 2025-11-28_06-58-05_1.jpg
+[DELETE] Old: 2025-11-28_06-57-46.mp4
+[DELETE] Old: 2025-11-28_06-57-49_3.jpg
+[DELETE] Old: 2025-11-28_06-57-48_2.jpg
+[DELETE] Old: 2025-11-28_06-57-46_1.jpg
+[DELETE] Old: 2025-11-28_06-57-26.mp4
+[DELETE] Old: 2025-11-28_06-57-32_3.jpg
+[DELETE] Old: 2025-11-28_06-57-27_2.jpg
+[DELETE] Old: 2025-11-28_06-57-26_1.jpg
+[DELETE] Old: 2025-11-28_06-56-59.mp4
+[DELETE] Old: 2025-11-28_06-57-02_3.jpg
+[DELETE] Old: 2025-11-28_06-57-01_2.jpg
+[DELETE] Old: 2025-11-28_06-56-59_1.jpg
+[DELETE] Old: 2025-11-28_06-56-02.mp4
+[DELETE] Old: 2025-11-28_06-56-05_3.jpg
+[DELETE] Old: 2025-11-28_06-56-04_2.jpg
+[DELETE] Old: 2025-11-28_06-56-02_1.jpg
+[DELETE] Old: 2025-11-28_06-55-00.mp4
+[DELETE] Old: 2025-11-28_06-55-02_3.jpg
+[DELETE] Old: 2025-11-28_06-55-01_2.jpg
+[DELETE] Old: 2025-11-28_06-55-00_1.jpg
+[DELETE] Old: 2025-11-28_06-53-56.mp4
+[DELETE] Old: 2025-11-28_06-53-57_3.jpg
+[DELETE] Old: 2025-11-28_06-53-56_2.jpg
+[DELETE] Old: 2025-11-28_06-53-56_1.jpg
+[DELETE] Old: 2025-11-28_06-49-57.mp4
+[DELETE] Old: 2025-11-28_06-49-58_3.jpg
+[DELETE] Old: 2025-11-28_06-49-57_2.jpg
+[DELETE] Old: 2025-11-28_06-49-57_1.jpg
+[DELETE] Old: 2025-11-28_06-49-41.mp4
+[DELETE] Old: 2025-11-28_06-49-43_3.jpg
+[DELETE] Old: 2025-11-28_06-49-42_2.jpg
+[DELETE] Old: 2025-11-28_06-49-41_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-40.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-40_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-41_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-42_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_13-41-40.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-40.mp4
+[h264 @ 0x79fe5c071880] error while decoding MB 25 49, bytestream -20
+[h264 @ 0x79fe5c071880] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c071880] error while decoding MB 0 44, bytestream 9039
+[h264 @ 0x79fe5c052880] error while decoding MB 113 43, bytestream -22
+[h264 @ 0x79fe5cdda380] error while decoding MB 79 44, bytestream -14
+[h264 @ 0x79fe5c071880] error while decoding MB 114 55, bytestream -26
+[h264 @ 0x79fe5c052880] error while decoding MB 105 46, bytestream -18
+[h264 @ 0x79fe5cd0c940] error while decoding MB 43 47, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 61 49, bytestream -8
+[h264 @ 0x79fe5c23db40] error while decoding MB 44 25, bytestream -36
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 14 48, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 30 47, bytestream -14
+[h264 @ 0x79fe5c250780] error while decoding MB 9 55, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 4 49, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 71 10, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 5 49, bytestream -12
+[h264 @ 0x79fe5cd0c940] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cd0c940] error while decoding MB 0 57, bytestream 394
+[h264 @ 0x79fe5caa3a80] error while decoding MB 43 46, bytestream -12
+[h264 @ 0x79fe5c2633c0] error while decoding MB 26 46, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 4 40, bytestream -26
+[h264 @ 0x79fe5c052880] error while decoding MB 38 40, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 51 46, bytestream -30
+[h264 @ 0x79fe5cb714c0] error while decoding MB 3 40, bytestream -10
+[h264 @ 0x79fe5c084300] cabac decode of qscale diff failed at 119 43
+[h264 @ 0x79fe5c084300] error while decoding MB 119 43, bytestream -6
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 57 50, bytestream -20
+[h264 @ 0x79fe5cdda380] error while decoding MB 40 55, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 30 57, bytestream -6
+[h264 @ 0x79fe5c071880] error while decoding MB 23 38, bytestream -16
+[h264 @ 0x79fe5c084300] error while decoding MB 58 39, bytestream -20
+[h264 @ 0x79fe5c052880] error while decoding MB 26 47, bytestream -24
+[h264 @ 0x79fe5c9d6040] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c9d6040] error while decoding MB 0 44, bytestream 14552
+[h264 @ 0x79fe5c250780] error while decoding MB 19 56, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 51 25, bytestream -24
+[h264 @ 0x79fe5caa3a80] error while decoding MB 47 36, bytestream -28
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-59.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-59_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-42-00_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-42-01_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_13-41-59.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_13-41-59.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_08-39-45.mp4
+[DELETE] Old: 2025-11-28_08-39-49_3.jpg
+[DELETE] Old: 2025-11-28_08-39-49_2.jpg
+[DELETE] Old: 2025-11-28_08-39-45_1.jpg
+[DELETE] Old: 2025-11-28_08-38-42.mp4
+[DELETE] Old: 2025-11-28_08-38-42_1.jpg
+[DELETE] Old: 2025-11-28_08-38-21.mp4
+[DELETE] Old: 2025-11-28_08-38-21_1.jpg
+[DELETE] Old: 2025-11-28_08-37-52.mp4
+[DELETE] Old: 2025-11-28_08-37-55_3.jpg
+[DELETE] Old: 2025-11-28_08-37-54_2.jpg
+[DELETE] Old: 2025-11-28_08-37-52_1.jpg
+[DELETE] Old: 2025-11-28_08-36-39.mp4
+[DELETE] Old: 2025-11-28_08-36-40_3.jpg
+[DELETE] Old: 2025-11-28_08-36-40_2.jpg
+[DELETE] Old: 2025-11-28_08-36-39_1.jpg
+[DELETE] Old: 2025-11-28_08-35-20.mp4
+[DELETE] Old: 2025-11-28_08-35-22_3.jpg
+[DELETE] Old: 2025-11-28_08-35-21_2.jpg
+[DELETE] Old: 2025-11-28_08-35-20_1.jpg
+[DELETE] Old: 2025-11-28_08-33-56.mp4
+[DELETE] Old: 2025-11-28_08-34-04_3.jpg
+[DELETE] Old: 2025-11-28_08-34-00_2.jpg
+[DELETE] Old: 2025-11-28_08-33-56_1.jpg
+[DELETE] Old: 2025-11-28_08-33-46.mp4
+[DELETE] Old: 2025-11-28_08-33-48_3.jpg
+[DELETE] Old: 2025-11-28_08-33-47_2.jpg
+[DELETE] Old: 2025-11-28_08-33-46_1.jpg
+[DELETE] Old: 2025-11-28_08-28-02.mp4
+[DELETE] Old: 2025-11-28_08-28-03_3.jpg
+[DELETE] Old: 2025-11-28_08-28-02_2.jpg
+[DELETE] Old: 2025-11-28_08-28-02_1.jpg
+[DELETE] Old: 2025-11-28_08-27-47.mp4
+[DELETE] Old: 2025-11-28_08-27-49_3.jpg
+[DELETE] Old: 2025-11-28_08-27-48_2.jpg
+[DELETE] Old: 2025-11-28_08-27-47_1.jpg
+[DELETE] Old: 2025-11-28_08-26-20.mp4
+[DELETE] Old: 2025-11-28_08-26-23_3.jpg
+[DELETE] Old: 2025-11-28_08-26-21_2.jpg
+[DELETE] Old: 2025-11-28_08-26-20_1.jpg
+[DELETE] Old: 2025-11-28_08-26-06.mp4
+[DELETE] Old: 2025-11-28_08-26-08_3.jpg
+[DELETE] Old: 2025-11-28_08-26-07_2.jpg
+[DELETE] Old: 2025-11-28_08-26-06_1.jpg
+[DELETE] Old: 2025-11-28_08-24-11.mp4
+[DELETE] Old: 2025-11-28_08-24-16_3.jpg
+[DELETE] Old: 2025-11-28_08-24-13_2.jpg
+[DELETE] Old: 2025-11-28_08-24-11_1.jpg
+[DELETE] Old: 2025-11-28_08-23-01.mp4
+[DELETE] Old: 2025-11-28_08-23-02_3.jpg
+[DELETE] Old: 2025-11-28_08-23-02_2.jpg
+[DELETE] Old: 2025-11-28_08-23-01_1.jpg
+[DELETE] Old: 2025-11-28_08-22-45.mp4
+[DELETE] Old: 2025-11-28_08-22-49_3.jpg
+[DELETE] Old: 2025-11-28_08-22-46_2.jpg
+[DELETE] Old: 2025-11-28_08-22-45_1.jpg
+[DELETE] Old: 2025-11-28_08-21-16.mp4
+[DELETE] Old: 2025-11-28_08-21-20_3.jpg
+[DELETE] Old: 2025-11-28_08-21-17_2.jpg
+[DELETE] Old: 2025-11-28_08-21-16_1.jpg
+[DELETE] Old: 2025-11-28_08-19-53.mp4
+[DELETE] Old: 2025-11-28_08-19-58_3.jpg
+[DELETE] Old: 2025-11-28_08-19-55_2.jpg
+[DELETE] Old: 2025-11-28_08-19-53_1.jpg
+[DELETE] Old: 2025-11-28_08-19-30.mp4
+[DELETE] Old: 2025-11-28_08-19-30_1.jpg
+[DELETE] Old: 2025-11-28_08-18-38.mp4
+[DELETE] Old: 2025-11-28_08-18-40_3.jpg
+[DELETE] Old: 2025-11-28_08-18-39_2.jpg
+[DELETE] Old: 2025-11-28_08-18-38_1.jpg
+[DELETE] Old: 2025-11-28_08-18-16.mp4
+[DELETE] Old: 2025-11-28_08-18-20_3.jpg
+[DELETE] Old: 2025-11-28_08-18-18_2.jpg
+[DELETE] Old: 2025-11-28_08-18-16_1.jpg
+[DELETE] Old: 2025-11-28_08-17-05.mp4
+[DELETE] Old: 2025-11-28_08-17-11_3.jpg
+[DELETE] Old: 2025-11-28_08-17-10_2.jpg
+[DELETE] Old: 2025-11-28_08-17-05_1.jpg
+[DELETE] Old: 2025-11-28_08-16-16.mp4
+[DELETE] Old: 2025-11-28_08-16-18_3.jpg
+[DELETE] Old: 2025-11-28_08-16-17_2.jpg
+[DELETE] Old: 2025-11-28_08-16-16_1.jpg
+[DELETE] Old: 2025-11-28_08-15-29.mp4
+[DELETE] Old: 2025-11-28_08-15-30_3.jpg
+[DELETE] Old: 2025-11-28_08-15-29_2.jpg
+[DELETE] Old: 2025-11-28_08-15-29_1.jpg
+[DELETE] Old: 2025-11-28_08-14-59.mp4
+[DELETE] Old: 2025-11-28_08-15-02_3.jpg
+[DELETE] Old: 2025-11-28_08-15-00_2.jpg
+[DELETE] Old: 2025-11-28_08-14-59_1.jpg
+[DELETE] Old: 2025-11-28_08-14-24.mp4
+[DELETE] Old: 2025-11-28_08-14-29_3.jpg
+[DELETE] Old: 2025-11-28_08-14-26_2.jpg
+[DELETE] Old: 2025-11-28_08-14-24_1.jpg
+[DELETE] Old: 2025-11-28_08-13-46.mp4
+[DELETE] Old: 2025-11-28_08-13-49_3.jpg
+[DELETE] Old: 2025-11-28_08-13-47_2.jpg
+[DELETE] Old: 2025-11-28_08-13-46_1.jpg
+[DELETE] Old: 2025-11-28_08-13-38.mp4
+[DELETE] Old: 2025-11-28_08-13-38_1.jpg
+[DELETE] Old: 2025-11-28_08-13-02.mp4
+[DELETE] Old: 2025-11-28_08-13-03_3.jpg
+[DELETE] Old: 2025-11-28_08-13-02_2.jpg
+[DELETE] Old: 2025-11-28_08-13-02_1.jpg
+[DELETE] Old: 2025-11-28_08-12-39.mp4
+[DELETE] Old: 2025-11-28_08-12-41_3.jpg
+[DELETE] Old: 2025-11-28_08-12-40_2.jpg
+[DELETE] Old: 2025-11-28_08-12-39_1.jpg
+[DELETE] Old: 2025-11-28_08-12-19.mp4
+[DELETE] Old: 2025-11-28_08-12-21_3.jpg
+[DELETE] Old: 2025-11-28_08-12-20_2.jpg
+[DELETE] Old: 2025-11-28_08-12-19_1.jpg
+[DELETE] Old: 2025-11-28_08-12-09.mp4
+[DELETE] Old: 2025-11-28_08-12-09_1.jpg
+[DELETE] Old: 2025-11-28_08-11-13.mp4
+[DELETE] Old: 2025-11-28_08-11-18_3.jpg
+[DELETE] Old: 2025-11-28_08-11-18_2.jpg
+[DELETE] Old: 2025-11-28_08-11-13_1.jpg
+[DELETE] Old: 2025-11-28_08-10-57.mp4
+[DELETE] Old: 2025-11-28_08-10-58_3.jpg
+[DELETE] Old: 2025-11-28_08-10-58_2.jpg
+[DELETE] Old: 2025-11-28_08-10-57_1.jpg
+[DELETE] Old: 2025-11-28_08-09-51.mp4
+[DELETE] Old: 2025-11-28_08-09-52_3.jpg
+[DELETE] Old: 2025-11-28_08-09-51_2.jpg
+[DELETE] Old: 2025-11-28_08-09-51_1.jpg
+[DELETE] Old: 2025-11-28_08-09-09.mp4
+[DELETE] Old: 2025-11-28_08-09-11_3.jpg
+[DELETE] Old: 2025-11-28_08-09-09_2.jpg
+[DELETE] Old: 2025-11-28_08-09-09_1.jpg
+[DELETE] Old: 2025-11-28_08-08-30.mp4
+[DELETE] Old: 2025-11-28_08-08-32_3.jpg
+[DELETE] Old: 2025-11-28_08-08-31_2.jpg
+[DELETE] Old: 2025-11-28_08-08-30_1.jpg
+[DELETE] Old: 2025-11-28_08-07-24.mp4
+[DELETE] Old: 2025-11-28_08-07-25_3.jpg
+[DELETE] Old: 2025-11-28_08-07-24_2.jpg
+[DELETE] Old: 2025-11-28_08-07-24_1.jpg
+[DELETE] Old: 2025-11-28_08-06-59.mp4
+[DELETE] Old: 2025-11-28_08-07-00_3.jpg
+[DELETE] Old: 2025-11-28_08-07-00_2.jpg
+[DELETE] Old: 2025-11-28_08-06-59_1.jpg
+[DELETE] Old: 2025-11-28_08-05-50.mp4
+[DELETE] Old: 2025-11-28_08-05-52_3.jpg
+[DELETE] Old: 2025-11-28_08-05-51_2.jpg
+[DELETE] Old: 2025-11-28_08-05-50_1.jpg
+[DELETE] Old: 2025-11-28_08-05-27.mp4
+[DELETE] Old: 2025-11-28_08-05-28_2.jpg
+[DELETE] Old: 2025-11-28_08-05-27_1.jpg
+[DELETE] Old: 2025-11-28_08-04-48.mp4
+[DELETE] Old: 2025-11-28_08-04-50_3.jpg
+[DELETE] Old: 2025-11-28_08-04-49_2.jpg
+[DELETE] Old: 2025-11-28_08-04-48_1.jpg
+[DELETE] Old: 2025-11-28_08-04-34.mp4
+[DELETE] Old: 2025-11-28_08-04-38_3.jpg
+[DELETE] Old: 2025-11-28_08-04-37_2.jpg
+[DELETE] Old: 2025-11-28_08-04-34_1.jpg
+[DELETE] Old: 2025-11-28_08-04-21.mp4
+[DELETE] Old: 2025-11-28_08-04-23_3.jpg
+[DELETE] Old: 2025-11-28_08-04-22_2.jpg
+[DELETE] Old: 2025-11-28_08-04-21_1.jpg
+[DELETE] Old: 2025-11-28_08-03-17.mp4
+[DELETE] Old: 2025-11-28_08-03-21_3.jpg
+[DELETE] Old: 2025-11-28_08-03-21_2.jpg
+[DELETE] Old: 2025-11-28_08-03-17_1.jpg
+[DELETE] Old: 2025-11-28_08-03-04.mp4
+[DELETE] Old: 2025-11-28_08-03-07_3.jpg
+[DELETE] Old: 2025-11-28_08-03-05_2.jpg
+[DELETE] Old: 2025-11-28_08-03-04_1.jpg
+[DELETE] Old: 2025-11-28_08-02-54.mp4
+[DELETE] Old: 2025-11-28_08-02-57_3.jpg
+[DELETE] Old: 2025-11-28_08-02-55_2.jpg
+[DELETE] Old: 2025-11-28_08-02-54_1.jpg
+[DELETE] Old: 2025-11-28_08-02-44.mp4
+[DELETE] Old: 2025-11-28_08-02-47_3.jpg
+[DELETE] Old: 2025-11-28_08-02-45_2.jpg
+[DELETE] Old: 2025-11-28_08-02-44_1.jpg
+[DELETE] Old: 2025-11-28_08-01-50.mp4
+[DELETE] Old: 2025-11-28_08-01-53_3.jpg
+[DELETE] Old: 2025-11-28_08-01-52_2.jpg
+[DELETE] Old: 2025-11-28_08-01-37.mp4
+[DELETE] Old: 2025-11-28_08-01-50_1.jpg
+[DELETE] Old: 2025-11-28_08-01-40_3.jpg
+[DELETE] Old: 2025-11-28_08-01-39_2.jpg
+[DELETE] Old: 2025-11-28_08-01-37_1.jpg
+[DELETE] Old: 2025-11-28_08-01-17.mp4
+[DELETE] Old: 2025-11-28_08-01-19_3.jpg
+[DELETE] Old: 2025-11-28_08-01-18_2.jpg
+[DELETE] Old: 2025-11-28_08-01-17_1.jpg
+[DELETE] Old: 2025-11-28_08-00-46.mp4
+[DELETE] Old: 2025-11-28_08-00-47_3.jpg
+[DELETE] Old: 2025-11-28_08-00-46_2.jpg
+[DELETE] Old: 2025-11-28_08-00-46_1.jpg
+[DELETE] Old: 2025-11-28_08-00-29.mp4
+[DELETE] Old: 2025-11-28_08-00-31_3.jpg
+[h264 @ 0x79fe5c2633c0] error while decoding MB 1 41, bytestream -24
+[h264 @ 0x79fe5c2633c0] error while decoding MB 73 19, bytestream -24
+[h264 @ 0x79fe5c084300] error while decoding MB 65 40, bytestream -6
+[h264 @ 0x79fe5c052880] error while decoding MB 47 41, bytestream -20
+[h264 @ 0x79fe5c0c2680] error while decoding MB 35 40, bytestream -10
+[h264 @ 0x79fe5c084300] error while decoding MB 46 35, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 5 50, bytestream -12
+[h264 @ 0x79fe5cdda380] error while decoding MB 96 51, bytestream -11
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 41 33, bytestream -20
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 7 51, bytestream -6
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 0 43, bytestream -8
+[h264 @ 0x79fe5cd0c940] error while decoding MB 113 52, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 60 42, bytestream -6
+[h264 @ 0x79fe5c0a1d40] cabac decode of qscale diff failed at 46 42
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 46 42, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 53 54, bytestream -14
+[h264 @ 0x79fe5cb714c0] error while decoding MB 85 48, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 90 49, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 92 41, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 46 50, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 87 42, bytestream -20
+[h264 @ 0x79fe5cd0c940] error while decoding MB 109 42, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 89 43, bytestream -6
+[h264 @ 0x79fe5caa3a80] error while decoding MB 31 61, bytestream -26
+[h264 @ 0x79fe5c2633c0] error while decoding MB 53 61, bytestream -16
+[h264 @ 0x79fe5cb714c0] error while decoding MB 17 47, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 82 53, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 117 46, bytestream -14
+[DELETE] Old: 2025-11-28_08-00-30_2.jpg
+[DELETE] Old: 2025-11-28_08-00-29_1.jpg
+[DELETE] Old: 2025-11-28_08-00-13.mp4
+[DELETE] Old: 2025-11-28_08-00-14_3.jpg
+[DELETE] Old: 2025-11-28_08-00-14_2.jpg
+[DELETE] Old: 2025-11-28_08-00-13_1.jpg
+[DELETE] Old: 2025-11-28_07-59-55.mp4
+[DELETE] Old: 2025-11-28_08-00-00_3.jpg
+[DELETE] Old: 2025-11-28_07-59-57_2.jpg
+[DELETE] Old: 2025-11-28_07-59-55_1.jpg
+[DELETE] Old: 2025-11-28_07-58-53.mp4
+[DELETE] Old: 2025-11-28_07-58-55_3.jpg
+[DELETE] Old: 2025-11-28_07-58-54_2.jpg
+[DELETE] Old: 2025-11-28_07-58-54_1.jpg
+[DELETE] Old: 2025-11-28_07-58-32.mp4
+[DELETE] Old: 2025-11-28_07-58-34_3.jpg
+[DELETE] Old: 2025-11-28_07-58-33_2.jpg
+[DELETE] Old: 2025-11-28_07-58-32_1.jpg
+[DELETE] Old: 2025-11-28_07-57-20.mp4
+[DELETE] Old: 2025-11-28_07-57-23_3.jpg
+[DELETE] Old: 2025-11-28_07-57-21_2.jpg
+[DELETE] Old: 2025-11-28_07-57-20_1.jpg
+[DELETE] Old: 2025-11-28_07-57-15.mp4
+[DELETE] Old: 2025-11-28_07-57-15_1.jpg
+[DELETE] Old: 2025-11-28_07-56-54.mp4
+[DELETE] Old: 2025-11-28_07-56-58_3.jpg
+[DELETE] Old: 2025-11-28_07-56-55_2.jpg
+[DELETE] Old: 2025-11-28_07-56-54_1.jpg
+[DELETE] Old: 2025-11-28_07-56-45.mp4
+[DELETE] Old: 2025-11-28_07-56-45_1.jpg
+[DELETE] Old: 2025-11-28_07-56-34.mp4
+[DELETE] Old: 2025-11-28_07-56-36_3.jpg
+[DELETE] Old: 2025-11-28_07-56-35_2.jpg
+[DELETE] Old: 2025-11-28_07-56-34_1.jpg
+[DELETE] Old: 2025-11-28_07-55-43.mp4
+[DELETE] Old: 2025-11-28_07-55-44_3.jpg
+[DELETE] Old: 2025-11-28_07-55-43_2.jpg
+[DELETE] Old: 2025-11-28_07-55-43_1.jpg
+[DELETE] Old: 2025-11-28_07-55-23.mp4
+[DELETE] Old: 2025-11-28_07-55-25_3.jpg
+[DELETE] Old: 2025-11-28_07-55-24_2.jpg
+[DELETE] Old: 2025-11-28_07-55-23_1.jpg
+[DELETE] Old: 2025-11-28_07-54-00.mp4
+[DELETE] Old: 2025-11-28_07-54-01_3.jpg
+[DELETE] Old: 2025-11-28_07-54-00_2.jpg
+[DELETE] Old: 2025-11-28_07-54-00_1.jpg
+[DELETE] Old: 2025-11-28_07-53-09.mp4
+[DELETE] Old: 2025-11-28_07-53-11_3.jpg
+[DELETE] Old: 2025-11-28_07-53-10_2.jpg
+[DELETE] Old: 2025-11-28_07-52-37.mp4
+[DELETE] Old: 2025-11-28_07-53-09_1.jpg
+[DELETE] Old: 2025-11-28_07-52-39_3.jpg
+[DELETE] Old: 2025-11-28_07-52-38_2.jpg
+[DELETE] Old: 2025-11-28_07-52-37_1.jpg
+[DELETE] Old: 2025-11-28_07-51-32.mp4
+[DELETE] Old: 2025-11-28_07-51-34_3.jpg
+[DELETE] Old: 2025-11-28_07-51-33_2.jpg
+[DELETE] Old: 2025-11-28_07-51-32_1.jpg
+[DELETE] Old: 2025-11-28_07-51-03.mp4
+[DELETE] Old: 2025-11-28_07-51-05_3.jpg
+[DELETE] Old: 2025-11-28_07-51-04_2.jpg
+[DELETE] Old: 2025-11-28_07-51-03_1.jpg
+[DELETE] Old: 2025-11-28_07-50-24.mp4
+[DELETE] Old: 2025-11-28_07-50-27_3.jpg
+[DELETE] Old: 2025-11-28_07-50-25_2.jpg
+[DELETE] Old: 2025-11-28_07-50-24_1.jpg
+[DELETE] Old: 2025-11-28_07-49-57.mp4
+[DELETE] Old: 2025-11-28_07-49-58_3.jpg
+[DELETE] Old: 2025-11-28_07-49-57_2.jpg
+[DELETE] Old: 2025-11-28_07-49-57_1.jpg
+[DELETE] Old: 2025-11-28_07-48-45.mp4
+[DELETE] Old: 2025-11-28_07-48-47_3.jpg
+[DELETE] Old: 2025-11-28_07-48-46_2.jpg
+[DELETE] Old: 2025-11-28_07-48-45_1.jpg
+[DELETE] Old: 2025-11-28_07-47-32.mp4
+[DELETE] Old: 2025-11-28_07-47-35_3.jpg
+[DELETE] Old: 2025-11-28_07-47-32_2.jpg
+[DELETE] Old: 2025-11-28_07-47-32_1.jpg
+[DELETE] Old: 2025-11-28_07-46-31.mp4
+[DELETE] Old: 2025-11-28_07-46-33_3.jpg
+[DELETE] Old: 2025-11-28_07-46-32_2.jpg
+[DELETE] Old: 2025-11-28_07-46-31_1.jpg
+[DELETE] Old: 2025-11-28_07-45-53.mp4
+[DELETE] Old: 2025-11-28_07-45-56_3.jpg
+[DELETE] Old: 2025-11-28_07-45-54_2.jpg
+[DELETE] Old: 2025-11-28_07-45-53_1.jpg
+[DELETE] Old: 2025-11-28_07-45-21.mp4
+[DELETE] Old: 2025-11-28_07-45-23_3.jpg
+[DELETE] Old: 2025-11-28_07-45-22_2.jpg
+[DELETE] Old: 2025-11-28_07-45-21_1.jpg
+[DELETE] Old: 2025-11-28_07-44-35.mp4
+[DELETE] Old: 2025-11-28_07-44-37_3.jpg
+[DELETE] Old: 2025-11-28_07-44-36_2.jpg
+[DELETE] Old: 2025-11-28_07-44-35_1.jpg
+[DELETE] Old: 2025-11-28_07-43-29.mp4
+[DELETE] Old: 2025-11-28_07-43-31_3.jpg
+[DELETE] Old: 2025-11-28_07-43-30_2.jpg
+[DELETE] Old: 2025-11-28_07-43-29_1.jpg
+[DELETE] Old: 2025-11-28_07-43-23.mp4
+[DELETE] Old: 2025-11-28_07-43-23_1.jpg
+[DELETE] Old: 2025-11-28_07-42-21.mp4
+[DELETE] Old: 2025-11-28_07-42-22_3.jpg
+[DELETE] Old: 2025-11-28_07-42-22_2.jpg
+[DELETE] Old: 2025-11-28_07-42-21_1.jpg
+[DELETE] Old: 2025-11-28_07-42-08.mp4
+[DELETE] Old: 2025-11-28_07-42-08_1.jpg
+[DELETE] Old: 2025-11-28_07-41-15.mp4
+[DELETE] Old: 2025-11-28_07-41-16_3.jpg
+[DELETE] Old: 2025-11-28_07-41-16_2.jpg
+[DELETE] Old: 2025-11-28_07-41-15_1.jpg
+[DELETE] Old: 2025-11-28_07-41-00.mp4
+[DELETE] Old: 2025-11-28_07-41-00_2.jpg
+[DELETE] Old: 2025-11-28_07-41-00_1.jpg
+[DELETE] Old: 2025-11-28_07-40-12.mp4
+[DELETE] Old: 2025-11-28_07-40-14_3.jpg
+[DELETE] Old: 2025-11-28_07-40-13_2.jpg
+[DELETE] Old: 2025-11-28_07-40-12_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_14-34-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_14-34-08_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_14-34-09_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_14-34-10_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_14-34-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_14-34-08.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-09-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-09-33_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-09-35_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-09-36_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-09-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-09-33.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_09-19-12.mp4
+[DELETE] Old: 2025-11-28_09-19-13_3.jpg
+[DELETE] Old: 2025-11-28_09-19-12_2.jpg
+[DELETE] Old: 2025-11-28_09-19-12_1.jpg
+[DELETE] Old: 2025-11-28_09-13-22.mp4
+[DELETE] Old: 2025-11-28_09-13-23_2.jpg
+[DELETE] Old: 2025-11-28_09-13-23_3.jpg
+[DELETE] Old: 2025-11-28_09-13-22_1.jpg
+[DELETE] Old: 2025-11-28_09-11-40.mp4
+[DELETE] Old: 2025-11-28_09-11-44_3.jpg
+[DELETE] Old: 2025-11-28_09-11-41_2.jpg
+[DELETE] Old: 2025-11-28_09-11-40_1.jpg
+[DELETE] Old: 2025-11-28_08-57-50.mp4
+[DELETE] Old: 2025-11-28_08-57-55_3.jpg
+[DELETE] Old: 2025-11-28_08-57-51_2.jpg
+[DELETE] Old: 2025-11-28_08-57-50_1.jpg
+[DELETE] Old: 2025-11-28_08-57-28.mp4
+[DELETE] Old: 2025-11-28_08-57-29_3.jpg
+[DELETE] Old: 2025-11-28_08-57-29_2.jpg
+[DELETE] Old: 2025-11-28_08-57-28_1.jpg
+[DELETE] Old: 2025-11-28_08-56-11.mp4
+[DELETE] Old: 2025-11-28_08-56-12_3.jpg
+[DELETE] Old: 2025-11-28_08-56-11_2.jpg
+[DELETE] Old: 2025-11-28_08-56-11_1.jpg
+[DELETE] Old: 2025-11-28_08-55-18.mp4
+[DELETE] Old: 2025-11-28_08-55-19_3.jpg
+[DELETE] Old: 2025-11-28_08-55-19_2.jpg
+[DELETE] Old: 2025-11-28_08-55-18_1.jpg
+[DELETE] Old: 2025-11-28_08-53-42.mp4
+[DELETE] Old: 2025-11-28_08-53-43_3.jpg
+[DELETE] Old: 2025-11-28_08-53-43_2.jpg
+[DELETE] Old: 2025-11-28_08-53-42_1.jpg
+[DELETE] Old: 2025-11-28_08-53-33.mp4
+[DELETE] Old: 2025-11-28_08-53-34_3.jpg
+[DELETE] Old: 2025-11-28_08-53-34_2.jpg
+[DELETE] Old: 2025-11-28_08-53-33_1.jpg
+[DELETE] Old: 2025-11-28_08-53-19.mp4
+[DELETE] Old: 2025-11-28_08-53-19_2.jpg
+[DELETE] Old: 2025-11-28_08-53-19_1.jpg
+[DELETE] Old: 2025-11-28_08-52-36.mp4
+[DELETE] Old: 2025-11-28_08-52-38_3.jpg
+[DELETE] Old: 2025-11-28_08-52-37_2.jpg
+[DELETE] Old: 2025-11-28_08-52-36_1.jpg
+[DELETE] Old: 2025-11-28_08-51-35.mp4
+[DELETE] Old: 2025-11-28_08-51-39_3.jpg
+[DELETE] Old: 2025-11-28_08-51-38_2.jpg
+[DELETE] Old: 2025-11-28_08-51-35_1.jpg
+[DELETE] Old: 2025-11-28_08-51-18.mp4
+[DELETE] Old: 2025-11-28_08-51-21_3.jpg
+[DELETE] Old: 2025-11-28_08-51-19_2.jpg
+[DELETE] Old: 2025-11-28_08-51-18_1.jpg
+[DELETE] Old: 2025-11-28_08-50-06.mp4
+[DELETE] Old: 2025-11-28_08-50-11_3.jpg
+[DELETE] Old: 2025-11-28_08-50-10_2.jpg
+[DELETE] Old: 2025-11-28_08-50-06_1.jpg
+[DELETE] Old: 2025-11-28_08-49-50.mp4
+[DELETE] Old: 2025-11-28_08-49-52_3.jpg
+[DELETE] Old: 2025-11-28_08-49-51_2.jpg
+[DELETE] Old: 2025-11-28_08-49-50_1.jpg
+[DELETE] Old: 2025-11-28_08-48-46.mp4
+[DELETE] Old: 2025-11-28_08-48-50_3.jpg
+[DELETE] Old: 2025-11-28_08-48-49_2.jpg
+[DELETE] Old: 2025-11-28_08-48-46_1.jpg
+[DELETE] Old: 2025-11-28_08-48-27.mp4
+[DELETE] Old: 2025-11-28_08-48-29_3.jpg
+[DELETE] Old: 2025-11-28_08-48-28_2.jpg
+[DELETE] Old: 2025-11-28_08-48-27_1.jpg
+[h264 @ 0x79fe5c071880] error while decoding MB 75 55, bytestream -6
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 108 47, bytestream -10
+[h264 @ 0x79fe5cd0c940] left block unavailable for requested intra mode
+[h264 @ 0x79fe5cd0c940] error while decoding MB 0 49, bytestream 20039
+[h264 @ 0x79fe5c084300] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c084300] error while decoding MB 0 40, bytestream 13605
+[h264 @ 0x79fe5c250780] error while decoding MB 42 51, bytestream -6
+[h264 @ 0x79fe5c23db40] error while decoding MB 7 51, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 100 51, bytestream -10
+[h264 @ 0x79fe5caa3a80] error while decoding MB 32 59, bytestream -12
+[h264 @ 0x79fe5c250780] error while decoding MB 15 60, bytestream -19
+[h264 @ 0x79fe5cb714c0] error while decoding MB 4 64, bytestream -44
+[h264 @ 0x79fe5caa3a80] error while decoding MB 48 45, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 25 46, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 56 46, bytestream -18
+[h264 @ 0x79fe5cdda380] error while decoding MB 52 46, bytestream -14
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 31 47, bytestream -8
+[h264 @ 0x79fe5caa3a80] error while decoding MB 106 19, bytestream -24
+[h264 @ 0x79fe5c250780] error while decoding MB 22 49, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 22 49, bytestream -8
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 13 46, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 105 26, bytestream -22
+[h264 @ 0x79fe5c9d6040] error while decoding MB 13 44, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 51 44, bytestream -8
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 16 46, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 15 40, bytestream -12
+[h264 @ 0x79fe5c23db40] error while decoding MB 97 44, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 58 46, bytestream -10
+[h264 @ 0x79fe5cb714c0] error while decoding MB 23 38, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 0 51, bytestream -10
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 104 42, bytestream -14
+[h264 @ 0x79fe5cd0c940] error while decoding MB 52 38, bytestream -20
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 111 43, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 1 33, bytestream -6
+[h264 @ 0x79fe5cdda380] error while decoding MB 104 52, bytestream -18
+[DELETE] Old: 2025-11-28_08-47-24.mp4
+[DELETE] Old: 2025-11-28_08-47-24_1.jpg
+[DELETE] Old: 2025-11-28_08-47-15.mp4
+[DELETE] Old: 2025-11-28_08-47-08.mp4
+[DELETE] Old: 2025-11-28_08-47-15_1.jpg
+[DELETE] Old: 2025-11-28_08-47-10_2.jpg
+[DELETE] Old: 2025-11-28_08-47-08_1.jpg
+[DELETE] Old: 2025-11-28_08-46-51.mp4
+[DELETE] Old: 2025-11-28_08-46-55_3.jpg
+[DELETE] Old: 2025-11-28_08-46-54_2.jpg
+[DELETE] Old: 2025-11-28_08-46-51_1.jpg
+[DELETE] Old: 2025-11-28_08-45-51.mp4
+[DELETE] Old: 2025-11-28_08-45-55_3.jpg
+[DELETE] Old: 2025-11-28_08-45-53_2.jpg
+[DELETE] Old: 2025-11-28_08-45-51_1.jpg
+[DELETE] Old: 2025-11-28_08-45-45.mp4
+[DELETE] Old: 2025-11-28_08-45-45_2.jpg
+[DELETE] Old: 2025-11-28_08-45-45_1.jpg
+[DELETE] Old: 2025-11-28_08-45-26.mp4
+[DELETE] Old: 2025-11-28_08-45-27_3.jpg
+[DELETE] Old: 2025-11-28_08-45-27_2.jpg
+[DELETE] Old: 2025-11-28_08-45-26_1.jpg
+[DELETE] Old: 2025-11-28_08-44-26.mp4
+[DELETE] Old: 2025-11-28_08-44-28_3.jpg
+[DELETE] Old: 2025-11-28_08-44-28_2.jpg
+[DELETE] Old: 2025-11-28_08-44-26_1.jpg
+[DELETE] Old: 2025-11-28_08-44-00.mp4
+[DELETE] Old: 2025-11-28_08-44-02_3.jpg
+[DELETE] Old: 2025-11-28_08-44-01_2.jpg
+[DELETE] Old: 2025-11-28_08-44-00_1.jpg
+[DELETE] Old: 2025-11-28_08-43-05.mp4
+[DELETE] Old: 2025-11-28_08-43-05_1.jpg
+[DELETE] Old: 2025-11-28_08-42-42.mp4
+[DELETE] Old: 2025-11-28_08-42-45_3.jpg
+[DELETE] Old: 2025-11-28_08-42-44_2.jpg
+[DELETE] Old: 2025-11-28_08-42-42_1.jpg
+[DELETE] Old: 2025-11-28_08-41-03.mp4
+[DELETE] Old: 2025-11-28_08-41-06_3.jpg
+[DELETE] Old: 2025-11-28_08-41-05_2.jpg
+[DELETE] Old: 2025-11-28_08-41-03_1.jpg
+[CLEANUP] Drive cleanup done.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-55-28.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-55-28_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-55-30_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-55-31_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-01.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-55-28.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-01_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-02_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-03_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-01.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-33_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-34_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-36_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-06.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-56-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-06_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-07_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-08_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-06.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-39_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-40_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-41_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-57-39.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-57-39.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-00.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-00_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-01_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-02_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-00.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-33_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-34_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-35_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-58-33.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-58-33.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-08_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-10_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-11_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-59-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-08.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-26.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-26_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-27_2.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-59-26.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-26.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-37.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-37_1.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-59-37.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-37.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-48_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-49_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-50_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_15-59-48.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_15-59-48.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-08_1.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_16-00-08.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-08.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-18.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-18_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-19_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-20_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_16-00-18.mp4
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-41.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-18.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-41_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-43_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-44_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-14.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-00-41.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-14_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-15_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-16_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-46.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-14.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-47_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-48_3.jpg
+[INFO] Max video length reached.
+[RECORDING STARTED] /home/pramod/TapoMotionPhotos/2025-12-08_16-02-19.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-46.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-02-19_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-02-20_2.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-02-22_3.jpg
+[RECORDING STOPPED] Saved /home/pramod/TapoMotionPhotos/2025-12-08_16-02-19.mp4
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-01-46_1.jpg
+[UPLOADED] /home/pramod/TapoMotionPhotos/2025-12-08_16-02-19.mp4
+[CLEANUP] Running background cleanup...
+[DELETE] Old: 2025-11-28_10-06-22.mp4
+[DELETE] Old: 2025-11-28_10-06-22_2.jpg
+[DELETE] Old: 2025-11-28_10-06-22_1.jpg[h264 @ 0x79fe5cdda380] error while decoding MB 52 34, bytestream -16
+[h264 @ 0x79fe5cdda380] error while decoding MB 48 45, bytestream -28
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 9 54, bytestream -12
+[h264 @ 0x79fe5cb714c0] error while decoding MB 25 44, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 68 44, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 102 45, bytestream -18
+[h264 @ 0x79fe5c9d6040] error while decoding MB 33 39, bytestream -14
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 53 52, bytestream -10
+[h264 @ 0x79fe5cd0c940] error while decoding MB 75 44, bytestream -8
+[h264 @ 0x79fe5c071880] error while decoding MB 39 50, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 97 44, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 51 44, bytestream -14
+[h264 @ 0x79fe5cdda380] error while decoding MB 94 44, bytestream -16
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 114 49, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 56 59, bytestream -8
+[h264 @ 0x79fe5c2633c0] error while decoding MB 11 46, bytestream -14
+[h264 @ 0x79fe5c23db40] left block unavailable for requested intra4x4 mode -1
+[h264 @ 0x79fe5c23db40] error while decoding MB 0 42, bytestream 28980
+[h264 @ 0x79fe5c0c2680] error while decoding MB 106 46, bytestream -14
+[h264 @ 0x79fe5c052880] error while decoding MB 23 40, bytestream -6
+[h264 @ 0x79fe5cd0c940] error while decoding MB 6 40, bytestream -22
+[h264 @ 0x79fe5c9d6040] error while decoding MB 31 46, bytestream -18
+[h264 @ 0x79fe5caa3a80] error while decoding MB 50 41, bytestream -20
+[h264 @ 0x79fe5c2633c0] error while decoding MB 80 46, bytestream -6
+[h264 @ 0x79fe5c250780] error while decoding MB 34 40, bytestream -24
+[h264 @ 0x79fe5c0c2680] error while decoding MB 35 54, bytestream -22
+[h264 @ 0x79fe5c084300] error while decoding MB 47 55, bytestream -2
+[h264 @ 0x79fe5c084300] error while decoding MB 53 46, bytestream -20
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 107 45, bytestream -6
+[h264 @ 0x79fe5c2633c0] error while decoding MB 34 48, bytestream -18
+[h264 @ 0x79fe5c23db40] error while decoding MB 113 52, bytestream -10
+[h264 @ 0x79fe5c23db40] error while decoding MB 99 41, bytestream -6
+[h264 @ 0x79fe5c0afb00] error while decoding MB 35 48, bytestream -10
+[h264 @ 0x79fe5c0c2680] error while decoding MB 3 41, bytestream -24
+[h264 @ 0x79fe5c250780] error while decoding MB 1 43, bytestream -20
+[h264 @ 0x79fe5c0c2680] error while decoding MB 8 51, bytestream -6
+[h264 @ 0x79fe5c084300] error while decoding MB 118 46, bytestream -12
+[h264 @ 0x79fe5c0afb00] error while decoding MB 10 41, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 41 45, bytestream -16
+[h264 @ 0x79fe5c0afb00] error while decoding MB 2 54, bytestream -18
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 22 54, bytestream -16
+[h264 @ 0x79fe5c052880] error while decoding MB 31 56, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 53 47, bytestream -18
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 41 55, bytestream -16
+[h264 @ 0x79fe5c0a1d40] error while decoding MB 113 36, bytestream -12
+[h264 @ 0x79fe5cd0c940] error while decoding MB 74 31, bytestream -16
+[h264 @ 0x79fe5cd0c940] error while decoding MB 55 36, bytestream -8
+[h264 @ 0x79fe5c052880] error while decoding MB 36 54, bytestream -10
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 27 42, bytestream -14
+[h264 @ 0x79fe5caa3a80] error while decoding MB 89 35, bytestream -10
+[h264 @ 0x79fe5c2633c0] error while decoding MB 98 36, bytestream -14
+[h264 @ 0x79fe5c23db40] error while decoding MB 110 42, bytestream -6
+[h264 @ 0x79fe5c0c2680] error while decoding MB 114 31, bytestream -12
+[h264 @ 0x79fe5c071880] error while decoding MB 77 36, bytestream -18
+[h264 @ 0x79fe5c052880] error while decoding MB 51 54, bytestream -8
+[h264 @ 0x79fe5cdda380] error while decoding MB 107 35, bytestream -8
+[h264 @ 0x79fe5cb714c0] error while decoding MB 111 41, bytestream -6
+[h264 @ 0x79fe5c9d6040] error while decoding MB 35 37, bytestream -8
+[h264 @ 0x79fe5c250780] error while decoding MB 47 36, bytestream -5
+[h264 @ 0x79fe5c0c2680] error while decoding MB 41 53, bytestream -16
+[h264 @ 0x79fe5c084300] error while decoding MB 111 35, bytestream -14
+[h264 @ 0x79fe5c0ddfc0] error while decoding MB 44 36, bytestream -18
+[h264 @ 0x79fe5cdda380] error while decoding MB 101 42, bytestream -22
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 106 31, bytestream -26
+[h264 @ 0x79fe5caa3a80] error while decoding MB 95 42, bytestream -20
+[h264 @ 0x79fe5c2633c0] left block unavailable for requested intra mode
+[h264 @ 0x79fe5c2633c0] error while decoding MB 0 31, bytestream 11224
+[h264 @ 0x79fe5c9d6040] error while decoding MB 90 51, bytestream -12
+[h264 @ 0x79fe5cc3ef00] error while decoding MB 24 35, bytestream -8
+[h264 @ 0x79fe5c9d6040] error while decoding MB 110 39, bytestream -28
