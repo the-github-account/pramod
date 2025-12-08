@@ -1,0 +1,34 @@
+1. ingest all PDF file
+   > python ingest_pdfs.py
+
+   Alt : I uswed old code ingest.pdf using utils_pdf.py 
+
+2. uvicorn query_api:app --host 0.0.0.0 --port 8000
+
+3. Testing...
+   curl -X POST http://localhost:8000/query \
+  -H "Content-Type: application/json" \
+  -d '{"question":"What is the hemoglobin value?"}'
+
+
+2. uvicorn server:app --reload --port 8000
+3. Testing...
+   curl http://localhost:8000/ask?q=Do+I+have+liver+issues%3F
+
+4. Web UI (HTML + JavaScript) : this will let you post the questions
+    cd web-ui
+    python3 -m http.server 9000
+    > http://localhost:9000
+
+5.  Chat UI (Streamlit)   : This will let you post the question
+    > streamlit run chat.py
+    > http://localhost:8501
+
+
+
+
+
+
+
+
+
