@@ -1,0 +1,29 @@
+
+
+python app.py --ingest file1.pdf file2.docx notes.txt
+python app.py --ingest "./docs/*.pdf"
+python app.py --ingest ./folder --recursive
+
+Clears (deletes) the entire Chroma vector database
+  python app.py --clear
+Clears the Chroma DB AND deletes the persistent registry. (--clear + remove document_store.json)A
+  python app.py --rebuild
+
+
+
+
+streamlit run app.py
+
+cloudflared tunnel --url http://localhost:8501
+
+
+
+
+
+
+
+
+
+
+
+
