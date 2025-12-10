@@ -1,0 +1,34 @@
+
+
+python app.py --ingest file1.pdf file2.docx notes.txt
+python app.py --ingest "./docs/*.pdf"
+python app.py --ingest ./folder --recursive
+
+python ingest.py --type Medical file.pdf
+
+Clears (deletes) the entire Chroma vector database
+  python app.py --clear
+Clears the Chroma DB AND deletes the persistent registry. (--clear + remove document_store.json)A
+  python app.py --rebuild
+
+python app.py --cli --force --type Medical --path "../../../arogya_report/*.pdf"
+
+
+
+
+streamlit run app.py
+
+cloudflared tunnel --url http://localhost:8501
+
+
+pip install pytesseract pdf2image
+sudo apt-get install -y poppler-utils tesseract-ocr
+
+
+
+
+
+
+
+
+

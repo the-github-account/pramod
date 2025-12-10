@@ -1,0 +1,15 @@
+streamlit>=1.32.0
+pdfplumber
+python-docx
+requests
+pytesseract
+pdf2image
+
+langchain>=0.2.0
+langchain-ollama
+langchain-text-splitters
+langchain-chroma
+chromadb
+langchain-community
+
+tqdm
