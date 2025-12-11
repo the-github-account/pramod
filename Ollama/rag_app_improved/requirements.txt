@@ -13,3 +13,8 @@ chromadb
 langchain-community
 
 tqdm
+
+pdfplumber
+pdf2image
+pytesseract
+Pillow

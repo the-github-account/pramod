@@ -1,24 +1,28 @@
-# app.py (Streamlit UI + CLI ingestion with --force, selectbox keys fixed)
+# app.py — Cleaned + Modernized Version (UI + CLI + Medical Parser Integration)
+
 import os
 import sys
 import glob
 import base64
 import tempfile
 import traceback
-import time
+from pathlib import Path
 
 import streamlit as st
 from streamlit.runtime.scriptrunner import RerunException, RerunData
 
 from config import DOC_TYPES, TYPE_INSTRUCTIONS, MASTER_COLLECTION, TOP_K
 from store import load_document_store, save_document_store
-from ingestion import extract_text_from_file, ocr_pdf, download_pdf
+from ingestion import extract_text_from_file, download_pdf
 from db import ingest_text, get_collection, per_doc_collection
 from llm import generate_answer, stream_answer_words
-from medical_parser import parse_medical_report
+from medical_parser import parse_medical_pdf
 from financial_parser import parse_financial_document
 
-# CLI ingest function
+
+# ----------------------------------------
+# CLI INGESTION MODE
+# ----------------------------------------
 def run_cli_ingest(doc_type, path_glob, force_mode):
     print("=======================================")
     print("🚀 CLI INGEST MODE")
@@ -40,6 +44,7 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
     for path in files:
         name = os.path.basename(path)
 
+        # Handle re-ingest
         if name in store and not force_mode:
             print(f"⏭ Skipping {name} (already ingested)")
             continue
@@ -49,17 +54,18 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
 
         print(f"\n➡ Processing {name}")
 
-        text = extract_text_from_file(path)
-        if not text.strip():
-            print("🔍 Running OCR...")
-            text = ocr_pdf(path)
+        # Extract text for embeddings
+        text = extract_text_from_file(path, doc_type)
 
+        # Structured parsing
         structured = None
-        if doc_type.lower() == "medical":
-            structured = parse_medical_report(text)
-        elif doc_type.lower() == "financial":
-            structured = parse_financial_document(text)
+        ext = Path(path).suffix.lower()
+        if doc_type.lower() == "medical" and ext == ".pdf":
+            structured = parse_medical_pdf(path)
+        elif doc_type.lower() == "financial" and ext == ".pdf":
+            structured = parse_financial_document(path)
 
+        # Save metadata into document store
         meta = {
             "text": text,
             "source": name,
@@ -80,7 +86,10 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
     print("\n🎉 All documents processed successfully!")
     sys.exit(0)
 
-# CLI mode check
+
+# ----------------------------------------
+# CHECK FOR CLI CALL
+# ----------------------------------------
 if "--cli" in sys.argv:
     try:
         if "--type" not in sys.argv or "--path" not in sys.argv:
@@ -99,7 +108,13 @@ if "--cli" in sys.argv:
         traceback.print_exc()
         sys.exit(1)
 
-# Streamlit UI
+
+# ----------------------------------------
+# STREAMLIT APP UI
+# ----------------------------------------
+st.set_page_config(page_title="Modular RAG", layout="wide")
+st.title("📚 Modular RAG — UI + CLI (with --force)")
+
 if "document_store" not in st.session_state:
     st.session_state.document_store = load_document_store()
 
@@ -119,22 +134,23 @@ if "chat" not in st.session_state:
 if "ingest_running" not in st.session_state:
     st.session_state.ingest_running = False
 
-st.set_page_config(page_title="Modular RAG", layout="wide")
-st.title("📚 Modular RAG — UI + CLI (with --force)")
 
 tabs = st.tabs(["📥 Ingest", "📄 Documents", "💬 Chat"])
 
+
+# ----------------------------------------
 # INGEST TAB
+# ----------------------------------------
 with tabs[0]:
     st.header("Ingest documents")
 
     with st.form("ingest_form", clear_on_submit=False):
         doc_type = st.selectbox("Document type", DOC_TYPES, index=0, key="ingest_doc_type")
-        files = st.file_uploader("Upload files (pdf/txt/docx)", accept_multiple_files=True, type=["pdf", "txt", "docx"], key="ingest_files")
+        files = st.file_uploader("Upload files", accept_multiple_files=True, type=["pdf", "txt", "docx"], key="ingest_files")
         url = st.text_input("Or PDF URL", key="ingest_url")
         submit = st.form_submit_button("Ingest", key="ingest_submit")
 
-    if submit and not st.session_state.ingest_running:
+    if submit:
         st.session_state.ingest_running = True
         raise RerunException(RerunData())
 
@@ -142,13 +158,15 @@ with tabs[0]:
         try:
             items = []
 
+            # Local uploads
             if files:
                 for f in files:
-                    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=os.path.splitext(f.name)[1]).name
+                    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=Path(f.name).suffix).name
                     with open(tmp, "wb") as w:
                         w.write(f.read())
                     items.append((f.name, tmp))
 
+            # URL ingestion
             if url.strip():
                 tmp = download_pdf(url.strip())
                 items.append((url.strip(), tmp))
@@ -158,28 +176,28 @@ with tabs[0]:
                 st.session_state.ingest_running = False
                 raise RerunException(RerunData())
 
-            overall = st.progress(0)
+            progress = st.progress(0)
             total = len(items)
 
             for i, (name, path) in enumerate(items, start=1):
 
                 if name in st.session_state.document_store:
                     st.warning(f"⏭ Skipping {name} — already ingested")
-                    overall.progress(int(i/total * 100))
+                    progress.progress(int(i / total * 100))
                     continue
 
                 st.write(f"➡ Processing **{name}** as _{doc_type}_")
 
-                text = extract_text_from_file(path)
-                if not text.strip():
-                    st.info("Running OCR…")
-                    text = ocr_pdf(path)
+                # Extract text
+                text = extract_text_from_file(path, doc_type)
 
+                # Structured
                 structured = None
-                if doc_type == "Medical":
-                    structured = parse_medical_report(text)
-                elif doc_type == "Financial":
-                    structured = parse_financial_document(text)
+                ext = Path(path).suffix.lower()
+                if doc_type == "Medical" and ext == ".pdf":
+                    structured = parse_medical_pdf(path)
+                elif doc_type == "Financial" and ext == ".pdf":
+                    structured = parse_financial_document(path)
 
                 meta = {
                     "text": text,
@@ -192,15 +210,14 @@ with tabs[0]:
 
                 st.session_state.document_store[name] = meta
                 st.session_state.text_store[name] = text
-                if name not in st.session_state.uploaded_docs:
-                    st.session_state.uploaded_docs.append(name)
+                st.session_state.uploaded_docs.append(name)
 
                 save_document_store(st.session_state.document_store)
 
                 p = st.progress(0)
                 ingest_text(text, name, doc_type=doc_type, st_progress=p)
 
-                overall.progress(int(i/total * 100))
+                progress.progress(int(i / total * 100))
 
             st.success("🎉 Ingestion complete!")
 
@@ -211,66 +228,65 @@ with tabs[0]:
         st.session_state.ingest_running = False
         raise RerunException(RerunData())
 
+
+# ----------------------------------------
 # DOCUMENTS TAB
+# ----------------------------------------
 with tabs[1]:
     st.header("Documents")
 
-    if not st.session_state.uploaded_docs:
-        st.info("No documents found.")
-    else:
-        filter_type = st.selectbox("Filter by type", ["All Types"] + DOC_TYPES, key="docs_filter_type")
+    filter_type = st.selectbox("Filter by type", ["All Types"] + DOC_TYPES, key="docs_filter_type")
 
-        if filter_type == "All Types":
-            docs_list = st.session_state.uploaded_docs
+    docs_list = (
+        st.session_state.uploaded_docs
+        if filter_type == "All Types"
+        else [d for d in st.session_state.uploaded_docs if st.session_state.document_store[d]["doc_type"] == filter_type]
+    )
+
+    selected = st.selectbox("Select document", docs_list if docs_list else ["(none)"], key="docs_select_doc")
+
+    if selected != "(none)":
+        meta = st.session_state.document_store[selected]
+
+        st.subheader("Extracted text")
+        txt = meta.get("text", "")
+        st.write((txt[:1500] + "...") if len(txt) > 1500 else txt)
+
+        st.subheader("Structured data")
+        st.json(meta.get("structured"))
+
+        st.subheader("PDF Viewer")
+        local_path = meta.get("local_path")
+        if local_path and os.path.exists(local_path):
+            with open(local_path, "rb") as f:
+                pdf_b64 = base64.b64encode(f.read()).decode()
+            iframe = f'<iframe src="data:application/pdf;base64,{pdf_b64}" width="100%" height="600px"></iframe>'
+            st.components.v1.html(iframe, height=620)
         else:
-            docs_list = [
-                d for d in st.session_state.uploaded_docs
-                if st.session_state.document_store.get(d, {}).get("doc_type") == filter_type
-            ]
+            st.info("No PDF to preview.")
 
-        selected = st.selectbox("Select document", docs_list if docs_list else ["(none)"], key="docs_select_doc")
+        if st.button("🗑 Delete document", key="docs_delete_btn"):
+            st.session_state.document_store.pop(selected, None)
+            st.session_state.uploaded_docs.remove(selected)
+            st.session_state.text_store.pop(selected, None)
+            save_document_store(st.session_state.document_store)
+            st.success("Deleted.")
+            raise RerunException(RerunData())
 
-        if selected != "(none)":
-            meta = st.session_state.document_store[selected]
 
-            st.subheader("Extracted text")
-            txt = meta.get("text", "")
-            st.write((txt[:1500] + "...") if len(txt) > 1500 else txt)
-
-            st.subheader("Structured data")
-            st.json(meta.get("structured"))
-
-            st.subheader("PDF Viewer")
-            local_path = meta.get("local_path")
-            if local_path and os.path.exists(local_path):
-                with open(local_path, "rb") as f:
-                    pdf_b64 = base64.b64encode(f.read()).decode()
-                iframe = f'<iframe src="data:application/pdf;base64,{pdf_b64}" width="100%" height="600px"></iframe>'
-                st.components.v1.html(iframe, height=620)
-            else:
-                st.info("No PDF to preview.")
-
-            if st.button("🗑 Delete document", key="docs_delete_btn"):
-                st.session_state.document_store.pop(selected, None)
-                st.session_state.uploaded_docs.remove(selected)
-                st.session_state.text_store.pop(selected, None)
-                save_document_store(st.session_state.document_store)
-                st.success("Deleted.")
-                raise RerunException(RerunData())
-
+# ----------------------------------------
 # CHAT TAB
+# ----------------------------------------
 with tabs[2]:
     st.header("Chat")
 
     type_filter = st.selectbox("Filter by type", ["All Types"] + DOC_TYPES, key="chat_filter_type")
 
-    if type_filter == "All Types":
-        query_docs = st.session_state.uploaded_docs
-    else:
-        query_docs = [
-            d for d in st.session_state.uploaded_docs
-            if st.session_state.document_store[d]["doc_type"] == type_filter
-        ]
+    query_docs = (
+        st.session_state.uploaded_docs
+        if type_filter == "All Types"
+        else [d for d in st.session_state.uploaded_docs if st.session_state.document_store[d]["doc_type"] == type_filter]
+    )
 
     scope = st.selectbox("Query scope", ["ALL"] + query_docs, key="chat_query_scope")
 
@@ -279,27 +295,34 @@ with tabs[2]:
 
     if ask and question.strip():
         try:
-            if scope == "ALL":
-                col = get_collection(MASTER_COLLECTION)
-            else:
-                col = get_collection(per_doc_collection(scope))
+            col = (
+                get_collection(MASTER_COLLECTION)
+                if scope == "ALL"
+                else get_collection(per_doc_collection(scope))
+            )
 
             docs = col.similarity_search(question, k=TOP_K)
-            context = "\\n\\n".join(d.page_content for d in docs)
+            context = "\n\n".join(d.page_content for d in docs)
 
             selected_type = (
                 st.session_state.document_store[scope]["doc_type"]
-                if scope != "ALL" else type_filter
+                if scope != "ALL"
+                else type_filter
             )
+
             if selected_type == "All Types":
                 selected_type = "General"
 
+            # prepend additional context if available
             extra_instr = TYPE_INSTRUCTIONS.get(selected_type, TYPE_INSTRUCTIONS["General"])
+            structured = (
+                st.session_state.document_store[scope].get("structured")
+                if scope != "ALL"
+                else None
+            )
 
-            if scope != "ALL":
-                structured = st.session_state.document_store[scope].get("structured")
-                if structured and structured.get("summary"):
-                    context = structured["summary"] + "\\n\\n" + context
+            if structured and "summary" in structured:
+                context = structured["summary"] + "\n\n" + context
 
             prompt = f"""
 Document type: {selected_type}
@@ -329,3 +352,4 @@ Question: {question}
     st.subheader("Chat History")
     for role, msg in reversed(st.session_state.chat[-40:]):
         st.markdown(f"**{role}:** {msg}")
+

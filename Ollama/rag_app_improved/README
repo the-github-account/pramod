@@ -24,7 +24,10 @@ cloudflared tunnel --url http://localhost:8501
 pip install pytesseract pdf2image
 sudo apt-get install -y poppler-utils tesseract-ocr
 
-
+You may already have many of those in your project. For OCR to work, Tesseract OCR must be installed on the system (OS-level):
+  Ubuntu: sudo apt install tesseract-ocr libtesseract-dev
+pdf2image needs poppler:
+  Ubuntu: sudo apt install poppler-utils
 
 
 
