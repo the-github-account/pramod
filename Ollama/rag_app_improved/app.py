@@ -1,28 +1,22 @@
-# app.py — Cleaned + Modernized Version (UI + CLI + Medical Parser Integration)
-
+# app.py — CLI-first architecture with patient pivot trend view
 import os
 import sys
 import glob
-import base64
 import tempfile
 import traceback
-from pathlib import Path
+from collections import defaultdict
 
-import streamlit as st
-from streamlit.runtime.scriptrunner import RerunException, RerunData
-
+# Core imports safe for CLI mode
 from config import DOC_TYPES, TYPE_INSTRUCTIONS, MASTER_COLLECTION, TOP_K
 from store import load_document_store, save_document_store
 from ingestion import extract_text_from_file, download_pdf
 from db import ingest_text, get_collection, per_doc_collection
-from llm import generate_answer, stream_answer_words
-from medical_parser import parse_medical_pdf
+from medical_parser import parse_medical_pdf, extract_patient_info, tableize
 from financial_parser import parse_financial_document
 
-
-# ----------------------------------------
-# CLI INGESTION MODE
-# ----------------------------------------
+# ================================================================
+#                           CLI INGEST
+# ================================================================
 def run_cli_ingest(doc_type, path_glob, force_mode):
     print("=======================================")
     print("🚀 CLI INGEST MODE")
@@ -36,7 +30,7 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
     files = sorted(glob.glob(path_glob))
 
     if not files:
-        print("❌ No files found. Check your path or quotes.")
+        print("❌ No files found. Check your path.")
         sys.exit(1)
 
     print(f"📥 Found {len(files)} files")
@@ -44,42 +38,48 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
     for path in files:
         name = os.path.basename(path)
 
-        # Handle re-ingest
         if name in store and not force_mode:
             print(f"⏭ Skipping {name} (already ingested)")
             continue
         elif name in store and force_mode:
-            print(f"🔄 Re-ingesting {name} (force mode enabled)")
+            print(f"🔄 Re-ingesting {name}")
             store.pop(name, None)
 
         print(f"\n➡ Processing {name}")
 
-        # Extract text for embeddings
-        text = extract_text_from_file(path, doc_type)
+        text = extract_text_from_file(path, doc_type=doc_type)
+        if not text.strip():
+            print("⚠️ WARNING: No selectable text extracted; OCR fallback not available in CLI ingest.")
 
-        # Structured parsing
         structured = None
-        ext = Path(path).suffix.lower()
-        if doc_type.lower() == "medical" and ext == ".pdf":
-            structured = parse_medical_pdf(path)
-        elif doc_type.lower() == "financial" and ext == ".pdf":
-            structured = parse_financial_document(path)
+        patient_meta = {}
 
-        # Save metadata into document store
+        if doc_type.lower() == "medical":
+            # parse_medical_pdf accepts path or raw text
+            structured = parse_medical_pdf(path) if os.path.exists(path) else parse_medical_pdf(text)
+            patient_meta = extract_patient_info(structured)
+
+        elif doc_type.lower() == "financial":
+            structured = parse_financial_document(text)
+
         meta = {
             "text": text,
             "source": name,
             "local_path": path,
             "doc_type": doc_type,
             "structured": structured,
+            "patient": patient_meta,
             "ingested": True,
         }
 
         store[name] = meta
         save_document_store(store)
 
-        print("🧠 Embedding with Chroma...")
-        ingest_text(text, name, doc_type=doc_type)
+        print("🧠 Embedding with Chroma…")
+        try:
+            ingest_text(text, name, doc_type=doc_type)
+        except Exception as e:
+            print(f"⚠️ Embedding failed for {name}: {e}")
 
         print(f"✅ Done: {name}")
 
@@ -87,19 +87,18 @@ def run_cli_ingest(doc_type, path_glob, force_mode):
     sys.exit(0)
 
 
-# ----------------------------------------
-# CHECK FOR CLI CALL
-# ----------------------------------------
+# ================================================================
+#                EARLY EXIT IF RUNNING CLI MODE
+# ================================================================
 if "--cli" in sys.argv:
     try:
         if "--type" not in sys.argv or "--path" not in sys.argv:
-            print("Usage:")
-            print("python app.py --cli [--force] --type <Medical|Financial|General|Technical|Legal> --path \"folder/*.pdf\"")
+            print("Usage: python app.py --cli [--force] --type Medical --path \"folder/*.pdf\"")
             sys.exit(1)
 
         doc_type = sys.argv[sys.argv.index("--type") + 1]
         path_glob = sys.argv[sys.argv.index("--path") + 1]
-        force_mode = ("--force" in sys.argv)
+        force_mode = "--force" in sys.argv
 
         run_cli_ingest(doc_type, path_glob, force_mode)
 
@@ -109,12 +108,16 @@ if "--cli" in sys.argv:
         sys.exit(1)
 
 
-# ----------------------------------------
-# STREAMLIT APP UI
-# ----------------------------------------
-st.set_page_config(page_title="Modular RAG", layout="wide")
-st.title("📚 Modular RAG — UI + CLI (with --force)")
+# ================================================================
+#        STREAMLIT IMPORTS (Loaded Only After CLI Exit)
+# ================================================================
+import streamlit as st
+from streamlit.runtime.scriptrunner import RerunException, RerunData
+import pandas as pd
 
+# ================================================================
+#                   STREAMLIT STATE INIT
+# ================================================================
 if "document_store" not in st.session_state:
     st.session_state.document_store = load_document_store()
 
@@ -123,9 +126,8 @@ if "uploaded_docs" not in st.session_state:
 
 if "text_store" not in st.session_state:
     st.session_state.text_store = {
-        k: st.session_state.document_store[k]["text"]
+        k: st.session_state.document_store[k].get("text", "")
         for k in st.session_state.uploaded_docs
-        if "text" in st.session_state.document_store[k]
     }
 
 if "chat" not in st.session_state:
@@ -134,23 +136,24 @@ if "chat" not in st.session_state:
 if "ingest_running" not in st.session_state:
     st.session_state.ingest_running = False
 
+st.set_page_config(page_title="Modular RAG", layout="wide")
+st.title("📚 Modular RAG — UI + CLI (with --force)")
 
-tabs = st.tabs(["📥 Ingest", "📄 Documents", "💬 Chat"])
+tabs = st.tabs(["📥 Ingest", "🧑‍⚕️ Patients", "💬 Chat"])
 
-
-# ----------------------------------------
-# INGEST TAB
-# ----------------------------------------
+# -------------------------------
+# INGEST TAB (UI)
+# -------------------------------
 with tabs[0]:
     st.header("Ingest documents")
 
     with st.form("ingest_form", clear_on_submit=False):
         doc_type = st.selectbox("Document type", DOC_TYPES, index=0, key="ingest_doc_type")
-        files = st.file_uploader("Upload files", accept_multiple_files=True, type=["pdf", "txt", "docx"], key="ingest_files")
+        files = st.file_uploader("Upload files (pdf/txt/docx)", accept_multiple_files=True, type=["pdf", "txt", "docx"], key="ingest_files")
         url = st.text_input("Or PDF URL", key="ingest_url")
         submit = st.form_submit_button("Ingest", key="ingest_submit")
 
-    if submit:
+    if submit and not st.session_state.ingest_running:
         st.session_state.ingest_running = True
         raise RerunException(RerunData())
 
@@ -158,15 +161,13 @@ with tabs[0]:
         try:
             items = []
 
-            # Local uploads
             if files:
                 for f in files:
-                    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=Path(f.name).suffix).name
+                    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=os.path.splitext(f.name)[1]).name
                     with open(tmp, "wb") as w:
                         w.write(f.read())
                     items.append((f.name, tmp))
 
-            # URL ingestion
             if url.strip():
                 tmp = download_pdf(url.strip())
                 items.append((url.strip(), tmp))
@@ -176,28 +177,29 @@ with tabs[0]:
                 st.session_state.ingest_running = False
                 raise RerunException(RerunData())
 
-            progress = st.progress(0)
+            overall = st.progress(0)
             total = len(items)
 
             for i, (name, path) in enumerate(items, start=1):
 
                 if name in st.session_state.document_store:
                     st.warning(f"⏭ Skipping {name} — already ingested")
-                    progress.progress(int(i / total * 100))
+                    overall.progress(int(i/total * 100))
                     continue
 
                 st.write(f"➡ Processing **{name}** as _{doc_type}_")
 
-                # Extract text
-                text = extract_text_from_file(path, doc_type)
+                text = extract_text_from_file(path, doc_type=doc_type)
+                if not text.strip():
+                    st.info("No text extracted — file may be scanned.")
 
-                # Structured
                 structured = None
-                ext = Path(path).suffix.lower()
-                if doc_type == "Medical" and ext == ".pdf":
-                    structured = parse_medical_pdf(path)
-                elif doc_type == "Financial" and ext == ".pdf":
-                    structured = parse_financial_document(path)
+                if doc_type == "Medical":
+                    structured = parse_medical_pdf(path) if os.path.exists(path) else parse_medical_pdf(text)
+                elif doc_type == "Financial":
+                    structured = parse_financial_document(text)
+
+                patient_meta = extract_patient_info(structured) if structured else {}
 
                 meta = {
                     "text": text,
@@ -205,19 +207,25 @@ with tabs[0]:
                     "local_path": path,
                     "doc_type": doc_type,
                     "structured": structured,
+                    "patient": patient_meta,
                     "ingested": True,
                 }
 
                 st.session_state.document_store[name] = meta
                 st.session_state.text_store[name] = text
-                st.session_state.uploaded_docs.append(name)
+                if name not in st.session_state.uploaded_docs:
+                    st.session_state.uploaded_docs.append(name)
 
                 save_document_store(st.session_state.document_store)
 
                 p = st.progress(0)
-                ingest_text(text, name, doc_type=doc_type, st_progress=p)
+                try:
+                    ingest_text(text, name, doc_type=doc_type, st_progress=p)
+                except Exception:
+                    # fallback: try without progress object
+                    ingest_text(text, name, doc_type=doc_type)
 
-                progress.progress(int(i / total * 100))
+                overall.progress(int(i/total * 100))
 
             st.success("🎉 Ingestion complete!")
 
@@ -229,64 +237,105 @@ with tabs[0]:
         raise RerunException(RerunData())
 
 
-# ----------------------------------------
-# DOCUMENTS TAB
-# ----------------------------------------
+# -------------------------------
+# PATIENTS TAB (Pivot Trend View)
+# -------------------------------
 with tabs[1]:
-    st.header("Documents")
+    st.header("Patient Report Trends (Pivot View)")
 
-    filter_type = st.selectbox("Filter by type", ["All Types"] + DOC_TYPES, key="docs_filter_type")
+    # Group reports by normalized patient_name
+    patient_map = defaultdict(list)
+    for name in st.session_state.uploaded_docs:
+        meta = st.session_state.document_store.get(name, {})
+        if meta.get("doc_type") != "Medical":
+            continue
+        structured = meta.get("structured")
+        if not structured:
+            continue
+        patient = meta.get("patient", {}).get("patient_name", "unknown")
+        patient_map[patient].append(meta)
 
-    docs_list = (
-        st.session_state.uploaded_docs
-        if filter_type == "All Types"
-        else [d for d in st.session_state.uploaded_docs if st.session_state.document_store[d]["doc_type"] == filter_type]
-    )
+    patients = sorted(patient_map.keys())
+    if not patients:
+        st.info("No medical patient data available.")
+    else:
+        selected = st.selectbox("Select patient", patients)
 
-    selected = st.selectbox("Select document", docs_list if docs_list else ["(none)"], key="docs_select_doc")
+        if selected:
+            rows = []
+            for meta in patient_map[selected]:
+                date = meta.get("patient", {}).get("report_date")
+                year = None
+                if date:
+                    try:
+                        year = str(date).split("-")[0]
+                    except Exception:
+                        year = None
+                tables = tableize(meta.get("structured", {}))
+                for section, tests in tables.items():
+                    for t in tests:
+                        # unit handling: if unit present, append to test name
+                        unit = (t.get("Unit") or t.get("unit") or "").strip()
+                        test_name = f"{t['Test']} ({unit})" if unit else t["Test"]
 
-    if selected != "(none)":
-        meta = st.session_state.document_store[selected]
+                        raw_value = t.get("Value")
+                        numeric_value = None
+                        if raw_value is not None:
+                            try:
+                                numeric_value = float(str(raw_value).replace("L", "").replace("H", "").strip())
+                            except Exception:
+                                numeric_value = None
 
-        st.subheader("Extracted text")
-        txt = meta.get("text", "")
-        st.write((txt[:1500] + "...") if len(txt) > 1500 else txt)
+                        rows.append({
+                            "Test": test_name,
+                            "Value": numeric_value,
+                            "Year": year,
+                            "Date": date,
+                            "Flag": t.get("Flag") or t.get("flag")
+                        })
 
-        st.subheader("Structured data")
-        st.json(meta.get("structured"))
+            df = pd.DataFrame(rows)
+            if df.empty:
+                st.warning("No structured data found for this patient.")
+            else:
+                # pivot: index=Test, columns=Year, values=Value (last entry kept)
+                pivot = df.pivot_table(index="Test", columns="Year", values="Value", aggfunc="last")
+                pivot = pivot.reset_index().sort_values("Test")
 
-        st.subheader("PDF Viewer")
-        local_path = meta.get("local_path")
-        if local_path and os.path.exists(local_path):
-            with open(local_path, "rb") as f:
-                pdf_b64 = base64.b64encode(f.read()).decode()
-            iframe = f'<iframe src="data:application/pdf;base64,{pdf_b64}" width="100%" height="600px"></iframe>'
-            st.components.v1.html(iframe, height=620)
-        else:
-            st.info("No PDF to preview.")
+                # latest year flag
+                years = [c for c in pivot.columns if c != "Test"]
+                latest_year = None
+                try:
+                    # pick latest numeric year from rows
+                    candidate_years = [y for y in df["Year"].dropna().unique()]
+                    if candidate_years:
+                        latest_year = max(candidate_years)
+                except Exception:
+                    latest_year = None
 
-        if st.button("🗑 Delete document", key="docs_delete_btn"):
-            st.session_state.document_store.pop(selected, None)
-            st.session_state.uploaded_docs.remove(selected)
-            st.session_state.text_store.pop(selected, None)
-            save_document_store(st.session_state.document_store)
-            st.success("Deleted.")
-            raise RerunException(RerunData())
+                if latest_year:
+                    latest_flag_df = df[df["Year"] == latest_year][["Test", "Flag"]].drop_duplicates()
+                    pivot = pivot.merge(latest_flag_df, on="Test", how="left")
+                    pivot = pivot.rename(columns={"Flag": f"Flag ({latest_year})"})
+                st.subheader(f"Trend Overview — Latest Flag Year: {latest_year}")
+                st.dataframe(pivot, use_container_width=True)
 
 
-# ----------------------------------------
+# -------------------------------
 # CHAT TAB
-# ----------------------------------------
+# -------------------------------
 with tabs[2]:
     st.header("Chat")
 
     type_filter = st.selectbox("Filter by type", ["All Types"] + DOC_TYPES, key="chat_filter_type")
 
-    query_docs = (
-        st.session_state.uploaded_docs
-        if type_filter == "All Types"
-        else [d for d in st.session_state.uploaded_docs if st.session_state.document_store[d]["doc_type"] == type_filter]
-    )
+    if type_filter == "All Types":
+        query_docs = st.session_state.uploaded_docs
+    else:
+        query_docs = [
+            d for d in st.session_state.uploaded_docs
+            if st.session_state.document_store[d]["doc_type"] == type_filter
+        ]
 
     scope = st.selectbox("Query scope", ["ALL"] + query_docs, key="chat_query_scope")
 
@@ -295,34 +344,27 @@ with tabs[2]:
 
     if ask and question.strip():
         try:
-            col = (
-                get_collection(MASTER_COLLECTION)
-                if scope == "ALL"
-                else get_collection(per_doc_collection(scope))
-            )
+            if scope == "ALL":
+                col = get_collection(MASTER_COLLECTION)
+            else:
+                col = get_collection(per_doc_collection(scope))
 
             docs = col.similarity_search(question, k=TOP_K)
             context = "\n\n".join(d.page_content for d in docs)
 
             selected_type = (
                 st.session_state.document_store[scope]["doc_type"]
-                if scope != "ALL"
-                else type_filter
+                if scope != "ALL" else type_filter
             )
-
             if selected_type == "All Types":
                 selected_type = "General"
 
-            # prepend additional context if available
             extra_instr = TYPE_INSTRUCTIONS.get(selected_type, TYPE_INSTRUCTIONS["General"])
-            structured = (
-                st.session_state.document_store[scope].get("structured")
-                if scope != "ALL"
-                else None
-            )
 
-            if structured and "summary" in structured:
-                context = structured["summary"] + "\n\n" + context
+            if scope != "ALL":
+                structured = st.session_state.document_store[scope].get("structured")
+                if structured and structured.get("summary"):
+                    context = structured["summary"] + "\n\n" + context
 
             prompt = f"""
 Document type: {selected_type}
