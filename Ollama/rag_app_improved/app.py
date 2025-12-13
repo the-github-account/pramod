@@ -1,4 +1,4 @@
-# app.py — CLI-first architecture with patient pivot trend view
+# app.py — CLI-first architecture with patient pivot trend view & meaning/impact display
 import os
 import sys
 import glob
@@ -6,13 +6,38 @@ import tempfile
 import traceback
 from collections import defaultdict
 
-# Core imports safe for CLI mode
-from config import DOC_TYPES, TYPE_INSTRUCTIONS, MASTER_COLLECTION, TOP_K
+# safe imports for optional project modules
+try:
+    from config import DOC_TYPES, TYPE_INSTRUCTIONS, MASTER_COLLECTION, TOP_K
+except Exception:
+    # sensible defaults if config not present
+    DOC_TYPES = ["Medical", "Financial", "General"]
+    TYPE_INSTRUCTIONS = {"General": "Answer from the document."}
+    MASTER_COLLECTION = "master"
+    TOP_K = 3
+
 from store import load_document_store, save_document_store
 from ingestion import extract_text_from_file, download_pdf
 from db import ingest_text, get_collection, per_doc_collection
 from medical_parser import parse_medical_pdf, extract_patient_info, tableize
-from financial_parser import parse_financial_document
+try:
+    from financial_parser import parse_financial_document
+except Exception:
+    def parse_financial_document(x): return None
+
+# optional LLM helpers (use if available)
+try:
+    from llm import generate_answer, stream_answer_words
+except Exception:
+    def generate_answer(prompt: str):
+        # fallback minimal response
+        return "LLM not available."
+
+    def stream_answer_words(answer, placeholder):
+        try:
+            placeholder.write(answer)
+        except Exception:
+            pass
 
 # ================================================================
 #                           CLI INGEST
@@ -223,7 +248,10 @@ with tabs[0]:
                     ingest_text(text, name, doc_type=doc_type, st_progress=p)
                 except Exception:
                     # fallback: try without progress object
-                    ingest_text(text, name, doc_type=doc_type)
+                    try:
+                        ingest_text(text, name, doc_type=doc_type)
+                    except Exception as e:
+                        st.warning(f"Embedding failed: {e}")
 
                 overall.progress(int(i/total * 100))
 
@@ -276,7 +304,8 @@ with tabs[1]:
                     for t in tests:
                         # unit handling: if unit present, append to test name
                         unit = (t.get("Unit") or t.get("unit") or "").strip()
-                        test_name = f"{t['Test']} ({unit})" if unit else t["Test"]
+                        display_name = t.get("DisplayName") or t.get("Test")
+                        test_name = f"{display_name} ({unit})" if unit else display_name
 
                         raw_value = t.get("Value")
                         numeric_value = None
@@ -291,7 +320,10 @@ with tabs[1]:
                             "Value": numeric_value,
                             "Year": year,
                             "Date": date,
-                            "Flag": t.get("Flag") or t.get("flag")
+                            "Flag": t.get("Flag") or t.get("flag"),
+                            "Meaning": t.get("Meaning") or t.get("meaning"),
+                            "Impact": t.get("Impact") or t.get("impact"),
+                            "MeaningSource": t.get("MeaningSource") or t.get("meaning_source")
                         })
 
             df = pd.DataFrame(rows)
@@ -306,7 +338,6 @@ with tabs[1]:
                 years = [c for c in pivot.columns if c != "Test"]
                 latest_year = None
                 try:
-                    # pick latest numeric year from rows
                     candidate_years = [y for y in df["Year"].dropna().unique()]
                     if candidate_years:
                         latest_year = max(candidate_years)
@@ -314,12 +345,30 @@ with tabs[1]:
                     latest_year = None
 
                 if latest_year:
-                    latest_flag_df = df[df["Year"] == latest_year][["Test", "Flag"]].drop_duplicates()
+                    latest_flag_df = df[df["Year"] == latest_year][["Test", "Flag", "Meaning", "Impact", "MeaningSource"]].drop_duplicates(subset=["Test"])
                     pivot = pivot.merge(latest_flag_df, on="Test", how="left")
                     pivot = pivot.rename(columns={"Flag": f"Flag ({latest_year})"})
+
                 st.subheader(f"Trend Overview — Latest Flag Year: {latest_year}")
                 st.dataframe(pivot, use_container_width=True)
 
+                st.markdown("### Test explanations (latest)")
+                if latest_year:
+                    for _, row in latest_flag_df.iterrows():
+                        flag_display = row.get("Flag", "")
+                        emoji_flag = ""
+                        if flag_display == "HIGH":
+                            emoji_flag = "🔴 HIGH"
+                        elif flag_display == "LOW":
+                            emoji_flag = "🔵 LOW"
+                        elif flag_display == "NORMAL":
+                            emoji_flag = "🟢 NORMAL"
+                        st.markdown(f"**{row['Test']}** — {emoji_flag}")
+                        st.write(f"- **Meaning:** {row.get('Meaning','')}")
+                        st.write(f"- **Impact:** {row.get('Impact','')}")
+                        src = row.get("MeaningSource")
+                        if src and src != "ref":
+                            st.caption(f"Meaning source: {src}")
 
 # -------------------------------
 # CHAT TAB
@@ -359,7 +408,7 @@ with tabs[2]:
             if selected_type == "All Types":
                 selected_type = "General"
 
-            extra_instr = TYPE_INSTRUCTIONS.get(selected_type, TYPE_INSTRUCTIONS["General"])
+            extra_instr = TYPE_INSTRUCTIONS.get(selected_type, TYPE_INSTRUCTIONS.get("General", ""))
 
             if scope != "ALL":
                 structured = st.session_state.document_store[scope].get("structured")
@@ -382,7 +431,10 @@ Question: {question}
                 answer = generate_answer(prompt)
 
             placeholder = st.empty()
-            stream_answer_words(answer, placeholder)
+            try:
+                stream_answer_words(answer, placeholder)
+            except Exception:
+                placeholder.write(answer)
 
             st.session_state.chat.append(("You", question))
             st.session_state.chat.append(("Assistant", answer))

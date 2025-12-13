@@ -36,10 +36,14 @@ def rebuild_text_from_parsed(parsed, fallback_text: str) -> str:
                 lo = e.get("reference_low")
                 hi = e.get("reference_high")
                 flag = e.get("flag") or ""
+                meaning = e.get("meaning", "")
+                impact = e.get("impact", "")
                 ref = ""
                 if lo is not None or hi is not None:
                     ref = f"({lo or ''}-{hi or ''})"
-                lines.append(f"{test_name}: {val} {unit} {flag} {ref}".strip())
+                # include brief meaning for context
+                short_meaning = f" Meaning: {meaning}" if meaning else ""
+                lines.append(f"{e.get('original_name')}: {val} {unit} {flag} {ref}.{short_meaning}".strip())
     out = "\n".join(lines)
     return out if len(out) > 10 else (fallback_text or "")
 

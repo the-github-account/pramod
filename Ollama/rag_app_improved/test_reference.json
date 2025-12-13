@@ -1,0 +1,278 @@
+{
+  "Total Cholesterol": {
+    "meaning": "Total amount of cholesterol in blood including HDL, LDL, and VLDL.",
+    "impact": "High values increase risk of atherosclerosis and heart disease. Normal levels indicate low cardiovascular risk.",
+    "category": "Lipid Profile"
+  },
+  "Triglycerides": {
+    "meaning": "Main form of fat in the body used for energy storage.",
+    "impact": "High levels are associated with metabolic syndrome, diabetes, and increased cardiac risk.",
+    "category": "Lipid Profile"
+  },
+  "HDL Cholesterol": {
+    "meaning": "'Good' cholesterol that helps remove LDL from blood vessels.",
+    "impact": "Low HDL increases heart disease risk. Higher HDL protects arteries.",
+    "category": "Lipid Profile"
+  },
+  "LDL Cholesterol": {
+    "meaning": "'Bad' cholesterol that promotes plaque buildup in arteries.",
+    "impact": "High LDL increases heart attack and stroke risk. Low LDL is generally safe.",
+    "category": "Lipid Profile"
+  },
+  "VLDL": {
+    "meaning": "Very-low-density lipoprotein that carries triglycerides.",
+    "impact": "High levels indicate increased risk of fatty liver and metabolic disease.",
+    "category": "Lipid Profile"
+  },
+  "Non-HDL Cholesterol": {
+    "meaning": "All potentially harmful cholesterol types combined (LDL, VLDL, etc.).",
+    "impact": "Better predictor of heart disease than LDL alone.",
+    "category": "Lipid Profile"
+  },
+  "LDL/HDL Ratio": {
+    "meaning": "Ratio of bad to good cholesterol.",
+    "impact": "Higher ratios indicate increased cardiovascular risk.",
+    "category": "Lipid Profile"
+  },
+  "Total Cholesterol/HDL Ratio": {
+    "meaning": "Overall cardiac risk indicator based on cholesterol balance.",
+    "impact": "Lower ratio means lower heart disease risk.",
+    "category": "Lipid Profile"
+  },
+  "Bilirubin Total": {
+    "meaning": "Waste product from breakdown of red blood cells.",
+    "impact": "High levels suggest jaundice, liver issues, or bile duct obstruction.",
+    "category": "Liver Function"
+  },
+  "Bilirubin Direct": {
+    "meaning": "Conjugated bilirubin processed by liver.",
+    "impact": "High values indicate cholestasis or liver inflammation.",
+    "category": "Liver Function"
+  },
+  "Bilirubin Indirect": {
+    "meaning": "Unconjugated bilirubin from RBC breakdown.",
+    "impact": "High levels suggest hemolysis or impaired liver processing.",
+    "category": "Liver Function"
+  },
+  "Total Protein": {
+    "meaning": "Combined levels of albumin and globulin.",
+    "impact": "Low levels indicate malnutrition or liver disease.",
+    "category": "Liver Function"
+  },
+  "Albumin": {
+    "meaning": "Main protein made by the liver helping regulate blood volume.",
+    "impact": "Low albumin indicates liver disease or nutritional deficiency.",
+    "category": "Liver Function"
+  },
+  "Globulin": {
+    "meaning": "Group of proteins aiding immunity.",
+    "impact": "Abnormal values suggest immune issues or liver dysfunction.",
+    "category": "Liver Function"
+  },
+  "A/G Ratio": {
+    "meaning": "Balance of albumin to globulin.",
+    "impact": "Low ratio indicates chronic illness or liver damage.",
+    "category": "Liver Function"
+  },
+  "SGOT (AST)": {
+    "meaning": "Enzyme elevated in liver and muscle damage.",
+    "impact": "High values indicate liver inflammation, heart issues, or muscle injury.",
+    "category": "Liver Function"
+  },
+  "SGPT (ALT)": {
+    "meaning": "Liver-specific enzyme indicating liver cell injury.",
+    "impact": "High levels strongly suggest liver damage.",
+    "category": "Liver Function"
+  },
+  "ALP": {
+    "meaning": "Enzyme in bile ducts and bone.",
+    "impact": "High levels indicate bile obstruction or bone growth.",
+    "category": "Liver Function"
+  },
+  "LDH": {
+    "meaning": "Enzyme released during tissue breakdown.",
+    "impact": "High levels indicate cell damage or hemolysis.",
+    "category": "General"
+  },
+  "Blood Urea": {
+    "meaning": "Waste from protein metabolism removed by kidneys.",
+    "impact": "High levels indicate kidney dysfunction or dehydration.",
+    "category": "Kidney Function"
+  },
+  "BUN": {
+    "meaning": "Blood urea nitrogen reflecting kidney filtration.",
+    "impact": "High BUN suggests poor kidney function or dehydration.",
+    "category": "Kidney Function"
+  },
+  "Creatinine": {
+    "meaning": "Key indicator of kidney filtering ability.",
+    "impact": "High creatinine indicates reduced kidney function; low is usually harmless.",
+    "category": "Kidney Function"
+  },
+  "Uric Acid": {
+    "meaning": "Byproduct of purine metabolism.",
+    "impact": "High levels cause gout or kidney stones.",
+    "category": "Kidney Function"
+  },
+  "Phosphorus": {
+    "meaning": "Mineral regulated by kidneys.",
+    "impact": "Abnormal values indicate kidney or bone disorders.",
+    "category": "Kidney Function"
+  },
+  "eGFR": {
+    "meaning": "Estimated kidney filtration rate.",
+    "impact": "Low eGFR means kidney disease; high indicates normal function.",
+    "category": "Kidney Function"
+  },
+  "Sodium": {
+    "meaning": "Electrolyte regulating water balance.",
+    "impact": "Abnormal values cause neurological symptoms.",
+    "category": "Electrolytes"
+  },
+  "Potassium": {
+    "meaning": "Electrolyte for heart rhythm and muscle contraction.",
+    "impact": "High/low levels can cause arrhythmias.",
+    "category": "Electrolytes"
+  },
+  "Chloride": {
+    "meaning": "Electrolyte maintaining acid–base balance.",
+    "impact": "Abnormal levels indicate dehydration or metabolic disorders.",
+    "category": "Electrolytes"
+  },
+  "Calcium": {
+    "meaning": "Mineral for bone, nerves, and muscle.",
+    "impact": "Abnormal levels affect muscle and heart function.",
+    "category": "Electrolytes"
+  },
+  "Ionized Calcium": {
+    "meaning": "Biologically active calcium form.",
+    "impact": "Abnormal levels cause neuromuscular issues.",
+    "category": "Electrolytes"
+  },
+  "pH": {
+    "meaning": "Acid–base balance of blood.",
+    "impact": "Changes indicate acidosis or alkalosis.",
+    "category": "Electrolytes"
+  },
+  "Fasting Glucose": {
+    "meaning": "Blood sugar after fasting.",
+    "impact": "High values indicate diabetes or prediabetes.",
+    "category": "Diabetes"
+  },
+  "HbA1c": {
+    "meaning": "Average blood sugar over 3 months.",
+    "impact": "High levels indicate chronic poor glucose control.",
+    "category": "Diabetes"
+  },
+  "Estimated Average Glucose": {
+    "meaning": "Converted value from HbA1c.",
+    "impact": "Indicates long-term glycemic trends.",
+    "category": "Diabetes"
+  },
+  "T3": {
+    "meaning": "Active thyroid hormone.",
+    "impact": "Low T3 indicates hypothyroidism; high T3 hyperthyroidism.",
+    "category": "Thyroid"
+  },
+  "T4": {
+    "meaning": "Thyroxine hormone produced by the thyroid.",
+    "impact": "Abnormal levels indicate thyroid dysfunction.",
+    "category": "Thyroid"
+  },
+  "TSH": {
+    "meaning": "Stimulates thyroid hormone production.",
+    "impact": "High TSH = hypothyroidism; low TSH = hyperthyroidism.",
+    "category": "Thyroid"
+  },
+  "Vitamin D": {
+    "meaning": "Hormone-like vitamin for bones and immunity.",
+    "impact": "Low levels cause fatigue, bone pain, low immunity.",
+    "category": "Vitamins"
+  },
+  "Vitamin B12": {
+    "meaning": "Vitamin needed for nerves and RBC production.",
+    "impact": "Low levels cause anemia, nerve issues, fatigue.",
+    "category": "Vitamins"
+  },
+  "Hemoglobin": {
+    "meaning": "Oxygen-carrying protein in red blood cells.",
+    "impact": "Low Hb indicates anemia; high Hb suggests dehydration or high RBC levels.",
+    "category": "CBC"
+  },
+  "RBC Count": {
+    "meaning": "Number of red blood cells.",
+    "impact": "Low RBC = anemia; high RBC = polycythemia.",
+    "category": "CBC"
+  },
+  "Hematocrit": {
+    "meaning": "Percentage of blood made of RBCs.",
+    "impact": "Low indicates anemia; high indicates dehydration.",
+    "category": "CBC"
+  },
+  "MCV": {
+    "meaning": "Average size of RBCs.",
+    "impact": "High MCV = B12/folate deficiency; low MCV = iron deficiency.",
+    "category": "CBC"
+  },
+  "MCH": {
+    "meaning": "Hemoglobin amount per RBC.",
+    "impact": "Abnormal levels show anemia types.",
+    "category": "CBC"
+  },
+  "MCHC": {
+    "meaning": "Hemoglobin concentration in RBCs.",
+    "impact": "Low MCHC = iron deficiency; high = spherocytosis.",
+    "category": "CBC"
+  },
+  "RDW": {
+    "meaning": "Variation in RBC size.",
+    "impact": "High RDW indicates anemia or mixed deficiencies.",
+    "category": "CBC"
+  },
+  "Platelets": {
+    "meaning": "Cells that help blood clot.",
+    "impact": "Low = bleeding risk; high = clotting risk.",
+    "category": "CBC"
+  },
+  "Neutrophils": {
+    "meaning": "White cells for infection defense.",
+    "impact": "High = bacterial infection; low = immune suppression.",
+    "category": "CBC"
+  },
+  "Lymphocytes": {
+    "meaning": "White cells for viral immunity.",
+    "impact": "High = viral infection; low = immune deficiency.",
+    "category": "CBC"
+  },
+  "Monocytes": {
+    "meaning": "Cells clearing dead tissue.",
+    "impact": "High = inflammation; low = bone marrow issues.",
+    "category": "CBC"
+  },
+  "Eosinophils": {
+    "meaning": "Cells involved in allergy and parasites.",
+    "impact": "High = allergy; low = normal.",
+    "category": "CBC"
+  },
+  "Basophils": {
+    "meaning": "Cells involved in allergic inflammation.",
+    "impact": "High = chronic inflammation or allergy.",
+    "category": "CBC"
+  },
+  "Urine pH": {
+    "meaning": "Acidity of urine.",
+    "impact": "Abnormal pH indicates infection or kidney stones.",
+    "category": "Urine"
+  },
+  "Urine Protein": {
+    "meaning": "Protein leakage into urine.",
+    "impact": "High protein indicates kidney disease.",
+    "category": "Urine"
+  },
+  "Urine Glucose": {
+    "meaning": "Sugar in urine.",
+    "impact": "Presence indicates uncontrolled diabetes.",
+    "category": "Urine"
+  }
+}
+
