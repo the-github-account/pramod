@@ -1,0 +1,14 @@
+DB_URL = "sqlite:///stocks.db"
+
+TELEGRAM_BOT_TOKEN = "YOUR_BOT_TOKEN"
+TELEGRAM_CHAT_ID = "YOUR_CHAT_ID"
+
+OPENAI_API_KEY = "YOUR_KEY"
+
+NIFTY_500 = [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "INFY.NS",
+    "HDFCBANK.NS",
+    "BEL.NS",
+]

@@ -1,0 +1,15 @@
+pandas
+numpy
+yfinance
+ta
+plotly
+streamlit
+sqlalchemy
+psycopg2-binary
+vectorbt
+scikit-learn
+requests
+openai
+python-telegram-bot
+beautifulsoup4
+lxml
